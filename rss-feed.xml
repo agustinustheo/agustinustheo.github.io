@@ -8,6 +8,13 @@ layout: none
     <description>{{ site.description | xml_escape }}</description>
     <link>{{ site.url }}</link>
     <atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml" />
+      <item>
+        <title>Lead Balancing: Book More Sales Calls Within a Day Without Starving Reps</title>
+        <description>A plain-language guide to handing out sales meetings with points so prospects meet sooner without leaving reps behind.</description>
+        <pubDate>Thu, 10 Dec 2026 09:00:00 +0700</pubDate>
+        <link>https://agustinustheodorus.com/lead-balancing/</link>
+        <guid isPermaLink="true">https://agustinustheodorus.com/lead-balancing/</guid>
+      </item>
     {% for post in site.posts limit:20 %}
       <item>
         <title>{{ post.title | xml_escape }}</title>
