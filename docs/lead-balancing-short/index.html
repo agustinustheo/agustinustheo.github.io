@@ -1,0 +1,3653 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lead Balancing: Why Your West Coast Team Is Losing East Coast Leads</title>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="description" content="Most sales teams never notice a wait-time gap between coasts until they look. Here is how round robin creates it, how to check your own team, and how a simple scoring rule fixes it.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Agustinus Theodorus">
+  <meta property="og:title" content="Sales Leaders, Your West Coast Team Is Losing East Coast Leads And You Don&#x27;t Even Know">
+  <meta property="og:description" content="Most sales teams never notice a wait-time gap between coasts until they look. Here is how round robin creates it, how to check your own team, and how a simple scoring rule fixes it.">
+  <meta property="og:url" content="https://agustinustheodorus.com/lead-balancing-short/">
+  <meta property="og:image" content="https://agustinustheodorus.com/lead-balancing/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Title card for Lead Balancing: Why Your West Coast Team Is Losing East Coast Leads, by Theo. A small diagram shows three reps&#x27; stacks of leads under a dashed line labelled max 3 ahead, with the next lead going to the rep furthest behind.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sales Leaders, Your West Coast Team Is Losing East Coast Leads And You Don&#x27;t Even Know">
+  <meta name="twitter:description" content="Most sales teams never notice a wait-time gap between coasts until they look. Here is how round robin creates it, how to check your own team, and how a simple scoring rule fixes it.">
+  <meta name="twitter:image" content="https://agustinustheodorus.com/lead-balancing/og.png">
+  <meta name="twitter:image:alt" content="Title card for Lead Balancing: Why Your West Coast Team Is Losing East Coast Leads, by Theo. A small diagram shows three reps&#x27; stacks of leads under a dashed line labelled max 3 ahead, with the next lead going to the rep furthest behind.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-alt: #f3f4f6;
+      --ink: #1b1f24;
+      --muted: #525d6b;
+      --border: #dfe4ea;
+      --grid: #e8ecf1;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --accent-ink: #ffffff;
+      --danger: #b91c1c;
+      --danger-soft: #fee2e2;
+      --tone-1: #3b4452;
+      --tone-2: #7b8696;
+      --tone-3: #c5cdd8;
+      --ring: #0284c7;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-serif: "Iowan Old Style", Charter, "Bitstream Charter", Georgia, serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #111317;
+        --surface: #181c22;
+        --surface-alt: #20262f;
+        --ink: #e8ecf1;
+        --muted: #9aa5b4;
+        --border: #2c3440;
+        --grid: #252c37;
+        --accent: #34d399;
+        --accent-soft: #103329;
+        --accent-ink: #071913;
+        --danger: #f87171;
+        --danger-soft: #3c1719;
+        --tone-1: #cbd5e1;
+        --tone-2: #8a97aa;
+        --tone-3: #4b5668;
+        --ring: #38bdf8;
+        --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #111317;
+      --surface: #181c22;
+      --surface-alt: #20262f;
+      --ink: #e8ecf1;
+      --muted: #9aa5b4;
+      --border: #2c3440;
+      --grid: #252c37;
+      --accent: #34d399;
+      --accent-soft: #103329;
+      --accent-ink: #071913;
+      --danger: #f87171;
+      --danger-soft: #3c1719;
+      --tone-1: #cbd5e1;
+      --tone-2: #8a97aa;
+      --tone-3: #4b5668;
+      --ring: #38bdf8;
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    :root[data-theme="light"] {
+      color-scheme: light;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 17px;
+      line-height: 1.66;
+      overflow-x: clip;
+    }
+
+    .page {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 20px 16px 64px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 28px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .topbar-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.02em;
+    }
+
+    .theme-btn {
+      appearance: none;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font: inherit;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--accent);
+    }
+
+    button:focus-visible, [tabindex]:focus-visible, input[type="range"]:focus-visible {
+      outline: 2px solid var(--ring);
+      outline-offset: 2px;
+    }
+
+    header.post-head {
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-family: var(--font-serif);
+      font-size: clamp(1.85rem, 5vw, 2.45rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      margin: 0 0 12px;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    .byline {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 36px 0 12px;
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      margin: 28px 0 10px;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      line-height: 1.3;
+      font-weight: 700;
+    }
+
+    article p {
+      margin: 0 0 16px;
+    }
+
+    article ol,
+    article ul {
+      margin: 0 0 16px;
+      padding-left: 1.4em;
+    }
+
+    article li {
+      margin: 0 0 6px;
+      padding-left: 2px;
+    }
+
+    article blockquote ol {
+      margin: 0;
+    }
+
+    article ol.score-terms {
+      margin: -6px 0 16px;
+      padding-left: 1.4em;
+    }
+
+    article ol.score-terms li {
+      margin: 0 0 4px;
+      padding-left: 2px;
+    }
+
+    /* Editorial figures: quiet, borderless-feel, full column width */
+    .fig {
+      margin: 30px 0 34px;
+      padding: 16px 0 14px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .fig-heading {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 650;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .fig-sub {
+      margin: 0 0 10px;
+      font-size: 13.5px;
+      line-height: 1.4;
+      color: var(--muted);
+    }
+
+    .fig-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 10px;
+      margin-bottom: 8px;
+      min-height: 32px;
+    }
+
+    .fig-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      margin: 0 0 10px;
+    }
+
+    .ctrl-btns {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .ctrl-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 29px;
+      padding: 0 7px;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 550;
+      line-height: 1;
+      cursor: pointer;
+      transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+    }
+
+    .ctrl-btn.ctrl-play {
+      min-width: 52px;
+    }
+
+    .ctrl-btn:hover:not(:disabled) {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .ctrl-btn:disabled {
+      opacity: 0.36;
+      cursor: default;
+    }
+
+    .ctrl-step {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .fig-rule-desc {
+      margin: 0 0 8px;
+      font-size: 13.5px;
+      line-height: 1.4;
+      color: var(--muted);
+    }
+
+    .fig-narration {
+      margin: 0 0 10px;
+      padding: 7px 10px;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      border-left: 3px solid var(--accent);
+      font-size: 13.5px;
+      line-height: 1.38;
+      font-weight: 550;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+
+    .fig-narration.is-warn {
+      border-left-color: var(--danger);
+    }
+
+    .fig-narration.is-muted {
+      border-left-color: var(--tone-2);
+    }
+
+    .seg {
+      display: inline-flex;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2px;
+      gap: 2px;
+      max-width: 100%;
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 550;
+      padding: 6px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      line-height: 1.15;
+      transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+      white-space: nowrap;
+    }
+
+    .seg-btn:hover {
+      color: var(--ink);
+    }
+
+    .seg-btn[aria-pressed="true"] {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--ink);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+    }
+
+    .seg-btn[data-rule="pt"][aria-pressed="true"] {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .fig svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      overflow: visible;
+      fill: var(--ink);
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .fig svg text {
+      font-family: var(--font-sans);
+    }
+
+    .fig svg .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .fig svg .muted {
+      fill: var(--muted);
+    }
+
+    .fig figcaption {
+      margin-top: 12px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    /* Figure 1: Scoreboard */
+    .f1-score {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 4px 10px;
+      font-size: 13.5px;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    .f1-score strong {
+      font-family: var(--font-mono);
+      font-weight: 700;
+    }
+
+    .f1-score .score-good {
+      color: var(--accent);
+    }
+
+    .f1-score .score-bad {
+      color: var(--danger);
+    }
+
+    .f1-score .score-sep {
+      color: var(--muted);
+    }
+
+    /* On phones "average wait" wraps to its own line; drop the dangling separator */
+    @media (max-width: 520px) {
+      .f1-score .score-sep:nth-child(6) { display: none; }
+    }
+
+    /* Figure 2: Balance scale result line */
+    .f2-result {
+      margin-top: 10px;
+      padding: 8px 12px;
+      min-height: 40px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px 8px;
+      font-size: 14px;
+      line-height: 1.3;
+      color: var(--muted);
+      transition: border-color 200ms ease, background-color 200ms ease, color 200ms ease;
+    }
+
+    .f2-result.is-winner {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .f2-result.is-whatif {
+      border-style: dashed;
+    }
+
+    .f2-res-win {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .f2-res-muted {
+      font-weight: 550;
+      color: var(--muted);
+    }
+
+    .f2-whatif-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 1px 8px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px dashed var(--tone-2);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 650;
+      line-height: 1.3;
+    }
+
+    /* Figure 4: 3-step indicator strip */
+    .step-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .step-pill {
+      appearance: none;
+      text-align: left;
+      padding: 6px 8px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      line-height: 1.25;
+      color: var(--muted);
+      cursor: pointer;
+      transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease;
+    }
+
+    .step-pill:hover {
+      border-color: var(--accent);
+      color: var(--ink);
+    }
+
+    .step-pill .step-num {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+      margin-bottom: 1px;
+    }
+
+    .step-pill.is-active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .step-pill.is-active .step-num {
+      color: var(--accent);
+    }
+
+    .step-pill.is-done {
+      color: var(--ink);
+    }
+
+    .slot-btn {
+      cursor: pointer;
+    }
+
+    .slot-btn:focus-visible rect {
+      stroke: var(--ring);
+      stroke-width: 2;
+    }
+
+    /* Figure 5: still chart + note */
+    .fig5-svg {
+      opacity: 0;
+      transition: opacity 320ms ease;
+    }
+
+    .fig5-svg.is-visible {
+      opacity: 1;
+    }
+
+    .fig5-note {
+      margin: 10px 0 0;
+      padding: 7px 10px;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      font-size: 13px;
+      line-height: 1.4;
+      color: var(--muted);
+    }
+
+    footer.post-foot {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 420px) {
+      body {
+        font-size: 16px;
+      }
+      .seg-btn {
+        padding: 6px 8px;
+        font-size: 13px;
+      }
+      .fig-narration {
+        font-size: 13px;
+        padding: 6px 8px;
+      }
+      .step-pill {
+        padding: 5px 6px;
+        font-size: 12.5px;
+      }
+      .ctrl-step {
+        font-size: 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .seg-btn, .ctrl-btn, .f2-result, .step-pill, .fig5-svg {
+        transition: none !important;
+      }
+      .fig5-svg {
+        opacity: 1 !important;
+      }
+    }
+
+    /* Team coverage calculator & realistic team table */
+    .calc-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0 0 14px;
+    }
+
+    .calc-preset {
+      appearance: none;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 550;
+      cursor: pointer;
+    }
+
+    .calc-preset:hover, .calc-preset[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .calc-field {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .calc-field label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .calc-field input[type="number"] {
+      width: 100%;
+      padding: 6px 8px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 16px;
+      font-weight: 650;
+    }
+
+    .calc-range-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .calc-range-row input[type="range"] {
+      flex: 1;
+      accent-color: var(--accent);
+    }
+
+    .calc-range-val {
+      font-family: var(--font-mono);
+      font-size: 15px;
+      font-weight: 700;
+      min-width: 40px;
+      text-align: right;
+    }
+
+    .calc-cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .calc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+    }
+
+    .calc-card-label {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .calc-card-num {
+      font-family: var(--font-mono);
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .calc-card-num.is-accent {
+      color: var(--accent);
+    }
+
+    .calc-card-num.is-warn {
+      color: var(--danger);
+    }
+
+    .calc-bar-track {
+      height: 7px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      overflow: hidden;
+      margin-bottom: 6px;
+    }
+
+    .calc-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--tone-1);
+      transition: width 160ms ease;
+    }
+
+    .calc-bar-fill.is-accent {
+      background: var(--accent);
+    }
+
+    .calc-bar-fill.is-warn {
+      background: var(--danger);
+    }
+
+    .calc-card-note {
+      font-size: 12.5px;
+      line-height: 1.38;
+      color: var(--muted);
+    }
+
+    .calc-verdict {
+      margin: 0;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: var(--surface-alt);
+      border-left: 3px solid var(--accent);
+      font-size: 14px;
+      line-height: 1.48;
+      color: var(--ink);
+    }
+
+    .data-table-wrap {
+      overflow-x: auto;
+      margin: 18px 0 22px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    table.data-table th,
+    table.data-table td {
+      padding: 9px 11px;
+      text-align: right;
+      border-bottom: 1px solid var(--border);
+    }
+
+    table.data-table th:first-child,
+    table.data-table td:first-child {
+      text-align: left;
+    }
+
+    table.data-table th {
+      font-size: 12.5px;
+      font-weight: 650;
+      color: var(--muted);
+      background: var(--surface-alt);
+    }
+
+    table.data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.data-table tr.is-highlight td {
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    article ul.check-list {
+      margin: -4px 0 18px;
+      padding-left: 1.35em;
+    }
+
+    article ul.check-list li {
+      margin: 0 0 6px;
+    }
+
+    @media (max-width: 560px) {
+      .calc-grid,
+      .calc-cards {
+        grid-template-columns: 1fr;
+      }
+    }
+    article a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    article a:hover {
+      text-decoration-thickness: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <nav class="topbar" aria-label="Page controls">
+      <span class="topbar-meta">Notes on scheduling &amp; sales</span>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle light or dark theme">Theme</button>
+    </nav>
+
+    <article>
+      <header class="post-head">
+        <h1>Sales Leaders, Your West Coast Team Is Losing East Coast Leads And You Don't Even Know</h1>
+        <p class="subtitle">Here's a simulation of how long East Coast buyers wait for a call, and the studies say slower responses are less likely to reach a decision maker. But most teams never check.</p>
+        <p class="byline">By Theo</p>
+      </header>
+
+      <p>Most sales leaders would like to think that they are "data driven" and they have the best in class system for measuring their sales team's progress. </p>
+      <p>They are losing leads coast-by-coast and they don't even know.&nbsp;</p>
+      <h2>You can't fix what you don't track</h2>
+      <p> How do you measure signals, coast by coast, that you can use to evaluate <b>if your team is doing the best </b>they can?&nbsp;</p>
+      <p>What I've noticed in sales teams is that sales distribution could get quite political.&nbsp;&nbsp;</p>
+      <p>So far, the way I've seen sales leaders solve this problem is to distribute leads fairly among their sales team. This basically means everyone just takes turns. In software engineering this would be called a "round robin algorithm".</p>
+      <p>That seems quite simple, right? But there's a catch. The round robin can drastically slow down your bookings on one coast and you don't even notice.</p>
+      <p>Imagine this: most of the buyers live on the East Coast but your sales team consists of mostly people on the West Coast. It's 9 am on the East Coast but it's 6 am on the West Coast. If they want to book a call with someone at 9 am, they couldn't because most of the reps are still asleep.&nbsp;</p>
+      <p>The overlap is too short because effectively you only have about 5 hours of overlap to book a call within 24 hours. That leaves the juicy East Coast leads waiting until the next day.</p>
+      <h3>But wait, how can you find this problem?</h3>
+      <p>What are the signals you can track from leads, coast by coast, that you can use to solve this problem?&nbsp;</p>
+      <p>I have a couple of ideas but these three are where you can start:</p>
+
+
+      <ul class="check-list">
+        <li><strong>Lead origin ratio</strong>: basically a ratio of where your leads are from (like which coast they're from).</li>
+        <li><strong>Time to first meeting</strong>: the time they have to wait before they jump on a call with your sales rep.</li>
+        <li><strong>Conversion rate</strong>: how many leads end up buying, based on which coast the lead is from.</li>
+      </ul>
+
+      <h2>Is there proof that booking within a day actually matters?</h2>
+
+
+
+      <p>15 years ago the HBR published a study,&nbsp;<a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads"><em>The Short Life of Online Sales Leads</em></a> (Harvard Business Review, 2011). In this study the researchers looked at how fast 2,241 American companies responded to buyers or leads online.&nbsp;</p>
+      <p>A company that responded within an hour is <b>60x more likely</b> to be able to talk to a decision maker than a company that waited 24 hours or more to respond.&nbsp;</p>
+      <p>The&nbsp;<a href="https://www.mortech.com/hs-fs/hub/25649/file-13535879-pdf/docs/mit_study.pdf"><em>Lead Response Management</em></a> study by MIT and InsideSales has quite a similar result. The study found that responding to a lead within 5 minutes instead of 30 minutes <b>raised contact odds 100x and qualification odds 21x</b>.</p>
+      <p>Most of the speed-to-lead benchmarks with the biggest numbers are based on online leads from a mix of B2C and B2B companies, not enterprise sales specifically. For your case if, let's say, you're selling enterprise software, it might not bring as significant benefits as portrayed in the studies.</p>
+      <p>With a booking link, the meeting is the first real conversation, so I think the wait for the meeting is basically your response time. If the call only happens a day or two later, their curiosity might be gone by then.</p>
+
+
+      <h2>How can you make your sales teams meet more buyers within 24 hours?</h2>
+      <p>Let's start with an example: you're running an American startup sales team. You have about 10 reps in total and because your company is a tech company based in California, you have 9 reps on the West Coast while you only have 1 rep on the East Coast. You found that 75% of your inbound demo requests via your booking links originate from the East Coast.</p>
+      <p>Because 9 out of your 10 reps are on the West Coast, about 70% of your demo call requests get paired with someone on the other coast.</p>
+      <p>To simulate what I'm talking about, I made a small synthetic simulation based on a simpler version of the scenario (two reps called Alice and Bob, and six leads) and I'm going to give a couple of different algorithms here:</p>
+      <ol>
+        <li><b>The round robin</b>, or as I like to call it, the "everyone just takes turns" algorithm.</li>
+        <li><b>The soonest free</b>: you have a person on your team who's free the soonest.</li>
+        <li><b>A points-based algorithm</b>: an algorithm that is weighing how soon a rep is available against how long it's been since they got a call.</li>
+      </ol>
+
+
+
+
+
+
+      <!-- FIGURE 1: Two lanes (Alice & Bob) -->
+      <figure class="fig" id="fig1">
+        <p class="fig-heading">Six leads, three ways to hand them out</p>
+        <p class="fig-sub">Round robin is what most teams use today. Start there, then try Soonest free and Points.</p>
+        <div class="fig-bar">
+          <div class="seg" role="group" aria-label="Rule to compare">
+            <button type="button" class="seg-btn" data-rule="rr" aria-pressed="true">Round robin</button>
+            <button type="button" class="seg-btn" data-rule="es" aria-pressed="false">Soonest free</button>
+            <button type="button" class="seg-btn" data-rule="pt" aria-pressed="false">Points (mine)</button>
+          </div>
+        </div>
+        <div class="fig-controls" id="ctrl1" role="group" aria-label="Figure 1 playback controls">
+          <div class="ctrl-btns">
+            <button type="button" class="ctrl-btn" data-action="replay" aria-label="Replay current rule">⟲</button>
+            <button type="button" class="ctrl-btn" data-action="prev" aria-label="Previous lead">◀</button>
+            <button type="button" class="ctrl-btn ctrl-play" data-action="toggle" aria-label="Play animation">Play</button>
+            <button type="button" class="ctrl-btn" data-action="next" aria-label="Next lead">▶</button>
+          </div>
+          <span class="ctrl-step" data-role="step">Take turns · lead 1 of 6</span>
+        </div>
+        <p class="fig-rule-desc" id="fig1-rule-desc"></p>
+        <p class="fig-narration" id="fig1-narration" aria-live="polite"></p>
+        <svg id="svg1" role="img" aria-labelledby="svg1-title svg1-desc">
+          <title id="svg1-title">Six leads handed to Alice and Bob under Take turns, Soonest free, and Points (mine)</title>
+          <desc id="svg1-desc">Two lanes for Alice (East) and Bob (West) showing the same six leads. Each lead shows when it comes in and when each rep is next free, in East Coast time. Take turns splits 3–3 with a 13.0h average wait and 28h and 32h waits. Soonest free averages 2.5h but gives all six leads to Alice (6–0). Points (mine) splits 3–3 at a 5.0h average wait and stays within a gap of 2.</desc>
+        </svg>
+        <div class="f1-score" id="fig1-score" aria-live="polite"></div>
+        <figcaption>Six made-up leads. With round robin the prospects wait longer, with soonest free Bob gets nothing, and with points it stays pretty fast and even.</figcaption>
+      </figure>
+
+      <h2>Let's play a game</h2>
+
+
+      <figure class="fig" id="team-calc">
+        <p class="fig-heading">Is it a routing problem or a staffing problem? Or both?</p>
+        <p class="fig-sub">Put in your own team or click one of the examples below. The numbers are rough and assume every rep gets an equal share.</p>
+        <div class="calc-presets" role="group" aria-label="Team presets">
+          <button type="button" class="calc-preset" data-e="1" data-w="9" data-pe="75" aria-pressed="true">Typical SF startup (1E / 9W, 75% East)</button>
+          <button type="button" class="calc-preset" data-e="3" data-w="7" data-pe="75" aria-pressed="false">Move 2 reps East (3E / 7W, 75% East)</button>
+          <button type="button" class="calc-preset" data-e="5" data-w="5" data-pe="75" aria-pressed="false">Balanced team (5E / 5W, 75% East)</button>
+        </div>
+        <div class="calc-grid">
+          <div class="calc-field">
+            <label for="calcEast">East Coast reps</label>
+            <input type="number" id="calcEast" min="0" max="50" value="1" inputmode="numeric">
+          </div>
+          <div class="calc-field">
+            <label for="calcWest">West Coast reps</label>
+            <input type="number" id="calcWest" min="0" max="50" value="9" inputmode="numeric">
+          </div>
+          <div class="calc-field">
+            <label for="calcDemand">Inbound leads from East Coast</label>
+            <div class="calc-range-row">
+              <input type="range" id="calcDemand" min="0" max="100" step="5" value="75">
+              <span class="calc-range-val" id="calcDemandVal">75%</span>
+            </div>
+          </div>
+        </div>
+        <div class="calc-cards">
+          <div class="calc-card">
+            <div class="calc-card-label">Leads sent cross-coast under round robin</div>
+            <div class="calc-card-num is-warn" id="calcRrOut">70%</div>
+            <div class="calc-bar-track"><div class="calc-bar-fill is-warn" id="calcRrBar" style="width:70%"></div></div>
+            <div class="calc-card-note" id="calcRrNote">Round robin doesn't care where the buyer is.</div>
+          </div>
+          <div class="calc-card">
+            <div class="calc-card-label">Lowest possible cross-coast share (keeping leads fair)</div>
+            <div class="calc-card-num is-accent" id="calcFloorOut">65%</div>
+            <div class="calc-bar-track"><div class="calc-bar-fill is-accent" id="calcFloorBar" style="width:65%"></div></div>
+            <div class="calc-card-note" id="calcFloorNote">The lowest it can go with your current rep split, if every rep still gets a fair share.</div>
+          </div>
+        </div>
+        <p class="calc-verdict" id="calcVerdict" aria-live="polite"></p>
+      </figure>
+
+      <h2>The points algorithm</h2>
+      <p>Coming from a software engineering background, the points algorithm was basically inspired by how engineers route connections away from overloaded servers.&nbsp;</p>
+      <p>In our case for the sales team, because there are different parameters (by having the team consist of people living on different coasts), instead of doing blind turn-taking, it's better to assign each rep a point or a score. The free rep with the highest score would end up being the one to take the call.&nbsp;</p>
+
+      <p>A sales rep can get scored based on four things:</p>
+
+      <ol class="score-terms">
+        <li><strong>Speed</strong>: how soon the sales rep is available (sooner means more points)</li>
+        <li><strong>Idle time</strong>: how long it's been since they last got a lead</li>
+        <li><strong>Time zone</strong>: whether they are in the same time zone as the new lead</li>
+        <li><strong>Behind</strong>: how many leads they are behind their fair share</li>
+      </ol>
+      <p>The idea behind the scores is this: we want to be as fair as possible without making the lead wait too long.</p>
+      <p>If another sales rep is available much sooner (roughly a day sooner when the other rep is only 1 lead behind), then in order for the lead to not wait too long, the faster rep would still win.&nbsp;</p>
+
+
+
+      <!-- FIGURE 2: Balance scale -->
+      <figure class="fig" id="fig2">
+        <p class="fig-heading">Who gets this lead?</p>
+        <p class="fig-sub">An East Coast prospect, and two reps who are free to take the meeting.</p>
+        <div class="fig-controls" id="ctrl2" role="group" aria-label="Figure 2 playback controls">
+          <div class="ctrl-btns">
+            <button type="button" class="ctrl-btn" data-action="replay" aria-label="Replay balance scale">⟲</button>
+            <button type="button" class="ctrl-btn" data-action="prev" aria-label="Previous step">◀</button>
+            <button type="button" class="ctrl-btn ctrl-play" data-action="toggle" aria-label="Play animation">Play</button>
+            <button type="button" class="ctrl-btn" data-action="next" aria-label="Next step">▶</button>
+          </div>
+          <span class="ctrl-step" data-role="step">Step 1 of 7</span>
+        </div>
+        <p class="fig-narration" id="fig2-narration" aria-live="polite"></p>
+        <svg id="svg2" role="img" aria-labelledby="svg2-title svg2-desc">
+          <title id="svg2-title">Balance scale comparing Alice and Charlie for an East Coast prospect</title>
+          <desc id="svg2-desc">A rep who is behind their fair share can win a lead even if another rep is a bit faster, but not if the prospect would have to wait much longer. Alice (East, even) starts with blocks for meeting 4 hours sooner and being on the same coast. Charlie (West, 1 lead behind) tips the scale with being 1 lead behind, so Charlie gets the lead.</desc>
+        </svg>
+        <div class="f2-result" id="fig2-result" aria-live="polite"></div>
+        <figcaption>This is a real decision from my synthetic simulation (I'm only showing two of the four reps). The blocks are to scale, and Charlie's extra idle time is so small you can't see it.</figcaption>
+      </figure>
+
+      <h2>Book first, assign after (shared calendar system)</h2>
+
+      <p>My <a href="https://stevenmoody.com">go-to-market partner</a> came up with a pretty neat idea. What if you showed every open time across the whole team instead?</p>
+      <p>And to make it fair and simple, the system would hide the open times of anyone who's already 3 leads ahead of whoever is furthest behind.</p>
+      <p>After the lead picks a time, the scoring comes down to the idle time, time zone, and who's furthest behind.&nbsp;</p>
+
+
+      <!-- FIGURE 4: Book first, assign after (3 clearly labelled steps) -->
+      <figure class="fig" id="fig4">
+        <p class="fig-heading">How book first, assign after works</p>
+        <p class="fig-sub">This is for an East Coast prospect. Click any open time to see which free rep gets it.</p>
+        <div class="fig-controls" id="ctrl4" role="group" aria-label="Figure 4 playback controls">
+          <div class="ctrl-btns">
+            <button type="button" class="ctrl-btn" data-action="replay" aria-label="Replay three-step booking animation">⟲</button>
+            <button type="button" class="ctrl-btn" data-action="prev" aria-label="Previous step">◀</button>
+            <button type="button" class="ctrl-btn ctrl-play" data-action="toggle" aria-label="Play animation">Play</button>
+            <button type="button" class="ctrl-btn" data-action="next" aria-label="Next step">▶</button>
+          </div>
+          <span class="ctrl-step" data-role="step">Step 1 of 3</span>
+        </div>
+        <div class="step-strip" role="group" aria-label="Booking steps">
+          <button type="button" class="step-pill" data-step="1"><span class="step-num">Step 1</span>Combine times</button>
+          <button type="button" class="step-pill" data-step="2"><span class="step-num">Step 2</span>Prospect picks</button>
+          <button type="button" class="step-pill" data-step="3"><span class="step-num">Step 3</span>Pick free rep</button>
+        </div>
+        <p class="fig-narration" id="fig4-narration" aria-live="polite"></p>
+        <svg id="svg4" role="img" aria-labelledby="svg4-title svg4-desc">
+          <title id="svg4-title">Three-step book-first flow: combine open times while hiding Alice, prospect picks a time, and the best free rep wins</title>
+          <desc id="svg4-desc">Step 1 hides Alice (2 ahead of fair share, 3 more than Bob and Charlie) and combines active reps' open times so 9:00 is hidden while 12:00 stays open via Dave. Step 2 moves the cursor to 1:30 and clicks. Step 3 compares free reps Charlie (1 behind) and Dave (even) and assigns Charlie to 1:30.</desc>
+        </svg>
+        <figcaption>A made-up Tuesday for an East Coast prospect. Alice is already 3 leads ahead of Bob and Charlie, so 9:00 doesn't show up.</figcaption>
+      </figure>
+
+      <h2>What happens on a more realistic team?</h2>
+
+      <blockquote>"Okay, but why do we need to do this? Wouldn't it be easier to just hire more people on the East Coast?"</blockquote>
+      <p>That's a fair question. </p>
+      <p>So to find out, I ran a synthetic simulation. Essentially there were 10 busy sales reps and the simulation ran across 4 weeks. Imagine that within those 4 weeks, 75% of the leads come from the East Coast. I compared round robin to the balanced points system, and then I tried moving more of the 10 reps to the East Coast (to make it fair, I ran each setup 20 times and took the average):</p>
+
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Team split (75% East leads)</th>
+              <th>Round robin &le;24h</th>
+              <th>Points &le;24h</th>
+              <th>Median wait (RR &rarr; Points)</th>
+              <th>Cross-coast (RR &rarr; Points)</th>
+              <th>Points worst gap</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1 East / 9 West</td>
+              <td>68.5%</td>
+              <td>83.3%</td>
+              <td>19.5h &rarr; 6.8h</td>
+              <td>69.8% &rarr; 65.2%</td>
+              <td>4.4 leads</td>
+            </tr>
+            <tr class="is-highlight">
+              <td>3 East / 7 West (2 reps moved East)</td>
+              <td>72.1%</td>
+              <td>86.9%</td>
+              <td>17.6h &rarr; 4.4h</td>
+              <td>59.8% &rarr; 45.3%</td>
+              <td>3.6 leads</td>
+            </tr>
+            <tr>
+              <td>5 East / 5 West</td>
+              <td>76.2%</td>
+              <td>88.8%</td>
+              <td>16.0h &rarr; 3.6h</td>
+              <td>49.5% &rarr; 26.4%</td>
+              <td>3.0 leads</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>The results above show that in a realistic scenario waiting hours were cut by ~65%, from about 19.5 hours to 6.8 hours.</p>
+      <p>That's just the first row!</p>
+      <p>The more equality you have between East Coast and West Coast teams the shorter the waiting times get. The cut goes up to 77.5% (from 16.0 to 3.6 hours) if you have an equal 50/50 team split.&nbsp;</p>
+      <p>To answer the question from the beginning, having more of your reps on the East Coast does help but it's not as effective as implementing the points-based algorithm.&nbsp;</p>
+      <h2>Points algorithm + shared calendar system</h2>
+      <p>Since we've already gone this far, might as well make a simulation combining both ideas.</p>
+      <p>The shared calendar would either have the pause mechanism that I described above or they would just default to whatever calendar system you use (in my simulation I copied how Cal.com does it).</p>
+
+
+
+      <!-- FIGURE 5: Synthetic simulation results (still horizontal bar chart) -->
+      <figure class="fig" id="fig5">
+        <p class="fig-heading">How fast each rule books vs. how uneven it gets</p>
+        <p class="fig-sub">The same 10 busy reps as the table above (1 East, 9 West, 75% of leads from the East Coast). Both groups test the same five setups.</p>
+        <svg id="svg5" class="fig5-svg" role="img" aria-labelledby="svg5-title svg5-desc">
+          <title id="svg5-title">Horizontal bar comparison of bookings within a day and worst lead gap across rules</title>
+          <desc id="svg5-desc">Ten busy reps, 1 East and 9 West, 75% East leads. When prospects take the first open time: round robin with each rep's calendar books 68.5% within a day with a 1.0 lead gap, points 83.3% with 4.4, soonest free 90.9% with 20.1, the shared calendar with Cal.com's default 91.0% with 25.0, and the shared calendar with the pause 84.6% with 6.2. When prospects pick one of the first 8 times shown: round robin 19.8% with 1.0, points 25.4% with 5.0, soonest free 33.8% with 24.3, shared calendar with Cal.com's default 62.3% with 20.2, and shared calendar with the pause 57.2% with 6.8.</desc>
+        </svg>
+        <p class="fig5-note">The gap is the worst it got in each run, averaged over all the runs. It can go past 3 when the reps who are furthest behind don't have any open time.</p>
+        <figcaption>Averages from my synthetic simulation, 20 runs of 4 business weeks each with the same 10 busy reps.</figcaption>
+      </figure>
+
+      <p>To see if this works with a real booking tool I tried running this on my own computer. I used an open-source version of Cal.com and I tried to make a Python script for it.</p>
+      <p>It worked. Cal.com took every booking, and the script paused and unpaused reps the way it should. The one thing I couldn't test was reschedules, because a reschedule could still move a meeting to a different rep.</p>
+      <p>You can see that the results show that each algorithm and each booking system is good at different things.</p>
+      <p>For example if you want to optimize for getting booked within a day, it's better to just go with Cal.com's default.</p>
+      <p>If you want to optimize for less unevenness, you can go for round robin. Essentially the algorithm and the system that I'm proposing would get you right around in the middle.&nbsp;</p>
+
+      <h2>What you can learn from all of this</h2>
+
+      <p>The lesson that you can take from this is that you need to be tracking your sales pipeline very closely, like tracing everything if you can.</p>
+      <p>You should understand that responding to a lead within 24 hours would probably get you ahead of your competitors. If you do see a problem from your cross-coast leads, then I would probably try to run a variation of this experiment for a month.</p>
+      <p>And if you need any more help or specific help, don't hesitate to reach out to us at massprecision.ai.</p>
+
+    </article>
+
+    <footer class="post-foot">
+      All simulation results are synthetic.
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      const motionMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const isReduced = () => motionMQ.matches;
+
+      // Theme toggle (honors prefers-color-scheme unless user explicitly toggles)
+      const themeBtn = document.getElementById('themeToggle');
+      function currentTheme() {
+        const explicit = document.documentElement.dataset.theme;
+        if (explicit === 'dark' || explicit === 'light') return explicit;
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      function updateThemeLabel() {
+        const dark = currentTheme() === 'dark';
+        themeBtn.textContent = dark ? 'Light mode' : 'Dark mode';
+        themeBtn.setAttribute('aria-pressed', String(dark));
+      }
+      themeBtn.addEventListener('click', () => {
+        const next = currentTheme() === 'dark' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = next;
+        updateThemeLabel();
+      });
+      updateThemeLabel();
+
+      // SVG & math helpers
+      function el(tag, attrs = {}, text = null) {
+        const node = document.createElementNS(SVG_NS, tag);
+        for (const [k, v] of Object.entries(attrs)) {
+          node.setAttribute(k, String(v));
+        }
+        if (text !== null) node.textContent = text;
+        return node;
+      }
+
+      function setAttrs(node, attrs) {
+        for (const [k, v] of Object.entries(attrs)) {
+          node.setAttribute(k, String(v));
+        }
+      }
+
+      const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+      const lerp = (a, b, t) => a + (b - a) * t;
+      const easeOutCubic = (t) => 1 - Math.pow(1 - t, 3);
+      const easeInOutCubic = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+
+      // Responsive pixel-matched SVG width (guarantees >= 13px text at 375px and clean proportions at 1280px)
+      function measureWidth(svg) {
+        const w = svg.getBoundingClientRect().width || svg.parentElement.clientWidth || 560;
+        return Math.round(clamp(w, 310, 660));
+      }
+
+      function observeResize(svg, onWidth) {
+        let lastW = measureWidth(svg);
+        onWidth(lastW);
+        if ('ResizeObserver' in window) {
+          const ro = new ResizeObserver(() => {
+            const w = measureWidth(svg);
+            if (Math.abs(w - lastW) >= 2) {
+              lastW = w;
+              onWidth(w);
+            }
+          });
+          ro.observe(svg.parentElement);
+        } else {
+          window.addEventListener('resize', () => {
+            const w = measureWidth(svg);
+            if (Math.abs(w - lastW) >= 2) {
+              lastW = w;
+              onWidth(w);
+            }
+          });
+        }
+      }
+
+      // Visibility-aware animation runner: pauses automatically off-screen or in background tabs
+      function createTicker(figEl, onVisibleChange) {
+        let visible = false;
+        let rafId = null;
+        let lastNow = 0;
+        let stepFn = null;
+
+        function loop(now) {
+          rafId = null;
+          if (!visible || document.hidden || !stepFn) return;
+          const dt = Math.min(0.05, (now - lastNow) / 1000);
+          lastNow = now;
+          const keepGoing = stepFn(dt);
+          if (keepGoing && visible && !document.hidden) {
+            rafId = requestAnimationFrame(loop);
+          }
+        }
+
+        function start(fn) {
+          stepFn = fn;
+          if (visible && !document.hidden && !rafId) {
+            lastNow = performance.now();
+            rafId = requestAnimationFrame(loop);
+          }
+        }
+
+        function stop() {
+          stepFn = null;
+          if (rafId) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+          }
+        }
+
+        function resumeIfNeeded() {
+          if (visible && !document.hidden && stepFn && !rafId) {
+            lastNow = performance.now();
+            rafId = requestAnimationFrame(loop);
+          }
+        }
+
+        function pause() {
+          if (rafId) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+          }
+        }
+
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden) pause();
+          else resumeIfNeeded();
+        });
+
+        if ('IntersectionObserver' in window) {
+          const io = new IntersectionObserver((entries) => {
+            for (const entry of entries) {
+              const nowVis = entry.isIntersecting;
+              if (nowVis !== visible) {
+                visible = nowVis;
+                if (visible) {
+                  if (onVisibleChange) onVisibleChange(true);
+                  resumeIfNeeded();
+                } else {
+                  pause();
+                  if (onVisibleChange) onVisibleChange(false);
+                }
+              }
+            }
+          }, { threshold: 0.05 });
+          io.observe(figEl);
+        } else {
+          visible = true;
+          if (onVisibleChange) onVisibleChange(true);
+        }
+
+        return { start, stop, isVisible: () => visible };
+      }
+
+      // Unified step-based playback controller for animated figures (1–4)
+      function posToStep(pos, count) {
+        if (pos <= 0) return { stepIdx: 0, localP: 0 };
+        if (pos >= count) return { stepIdx: count - 1, localP: 1 };
+        const whole = Math.floor(pos);
+        const frac = pos - whole;
+        if (frac < 1e-6 && whole >= 1) {
+          return { stepIdx: whole - 1, localP: 1 };
+        }
+        return { stepIdx: whole, localP: frac };
+      }
+
+      function createStepPlayer(opts) {
+        const {
+          figEl,
+          ctrlEl,
+          stepCount,
+          stepDur = 2.25,
+          formatLabel,
+          render,
+          onUserAction,
+          onSequenceEnd
+        } = opts;
+
+        const replayBtn = ctrlEl.querySelector('[data-action="replay"]');
+        const prevBtn = ctrlEl.querySelector('[data-action="prev"]');
+        const toggleBtn = ctrlEl.querySelector('[data-action="toggle"]');
+        const nextBtn = ctrlEl.querySelector('[data-action="next"]');
+        const stepEl = ctrlEl.querySelector('[data-role="step"]');
+
+        let pos = isReduced() ? stepCount : 0;
+        let playing = false;
+        let hasAutoPlayed = false;
+        let tween = null; // { from, to, elapsed, dur, displayStep }
+        let discreteTimer = null;
+
+        function clearDiscrete() {
+          if (discreteTimer) {
+            clearInterval(discreteTimer);
+            discreteTimer = null;
+          }
+        }
+
+        function currentDisplayStep() {
+          if (tween && tween.displayStep) return tween.displayStep;
+          return posToStep(pos, stepCount).stepIdx + 1;
+        }
+
+        function syncControls() {
+          const disp = currentDisplayStep();
+          prevBtn.disabled = disp <= 1;
+          nextBtn.disabled = disp >= stepCount;
+          toggleBtn.textContent = playing ? 'Pause' : 'Play';
+          toggleBtn.setAttribute('aria-label', playing ? 'Pause animation' : 'Play animation');
+          toggleBtn.setAttribute('aria-pressed', String(playing));
+          stepEl.textContent = formatLabel(disp, stepCount);
+        }
+
+        function drawNow() {
+          const { stepIdx, localP } = posToStep(pos, stepCount);
+          const dispIdx = (tween && tween.displayStep ? tween.displayStep : stepIdx + 1) - 1;
+          render(stepIdx, localP, dispIdx);
+          syncControls();
+        }
+
+        const ticker = createTicker(figEl, (vis) => {
+          if (vis && !hasAutoPlayed) {
+            hasAutoPlayed = true;
+            if (isReduced()) {
+              pos = stepCount;
+              playing = false;
+              drawNow();
+            } else {
+              playFrom(0, true);
+            }
+          }
+        });
+
+        function runLoop() {
+          ticker.start((dt) => {
+            if (tween) {
+              tween.elapsed += dt;
+              const p = clamp(tween.elapsed / tween.dur, 0, 1);
+              pos = lerp(tween.from, tween.to, easeInOutCubic(p));
+              if (p >= 1) {
+                pos = tween.to;
+                tween = null;
+                drawNow();
+                return false;
+              }
+              drawNow();
+              return true;
+            }
+            if (!playing) return false;
+            pos += dt / stepDur;
+            if (pos >= stepCount) {
+              pos = stepCount;
+              playing = false;
+              drawNow();
+              if (onSequenceEnd) onSequenceEnd();
+              return false;
+            }
+            drawNow();
+            return true;
+          });
+        }
+
+        function playFrom(startPos, isAuto = false) {
+          if (!isAuto) hasAutoPlayed = true;
+          clearDiscrete();
+          tween = null;
+          if (isReduced()) {
+            pos = clamp(startPos <= 0 ? 1 : startPos, 1, stepCount);
+            playing = false;
+            drawNow();
+            ticker.stop();
+            return;
+          }
+          pos = clamp(startPos, 0, stepCount);
+          playing = true;
+          drawNow();
+          runLoop();
+        }
+
+        function pause() {
+          hasAutoPlayed = true;
+          clearDiscrete();
+          playing = false;
+          tween = null;
+          ticker.stop();
+          syncControls();
+        }
+
+        function jumpTo(step1Based, animate = true) {
+          hasAutoPlayed = true;
+          clearDiscrete();
+          playing = false;
+          const target = clamp(step1Based, 1, stepCount);
+          if (!animate || isReduced() || !ticker.isVisible() || Math.abs(pos - target) < 1e-4) {
+            tween = null;
+            pos = target;
+            ticker.stop();
+            drawNow();
+            return;
+          }
+          const goingBack = target < pos;
+          tween = {
+            from: pos,
+            to: target,
+            elapsed: 0,
+            dur: goingBack ? 0.26 : 0.36,
+            displayStep: target
+          };
+          drawNow();
+          runLoop();
+        }
+
+        function togglePlay() {
+          if (onUserAction) onUserAction('toggle');
+          hasAutoPlayed = true;
+          if (playing) {
+            pause();
+            return;
+          }
+          if (isReduced()) {
+            // Reduced-motion Play steps discretely with no motion and stops at end
+            clearDiscrete();
+            const cur = currentDisplayStep();
+            if (cur >= stepCount) pos = 1;
+            playing = true;
+            drawNow();
+            discreteTimer = setInterval(() => {
+              if (pos >= stepCount) {
+                clearDiscrete();
+                playing = false;
+                syncControls();
+                return;
+              }
+              pos = Math.min(stepCount, Math.floor(pos) + 1);
+              if (pos >= stepCount) {
+                clearDiscrete();
+                playing = false;
+              }
+              drawNow();
+            }, stepDur * 1000);
+            return;
+          }
+          const startPos = pos >= stepCount - 1e-4 ? 0 : pos;
+          playFrom(startPos);
+        }
+
+        replayBtn.addEventListener('click', () => {
+          if (onUserAction) onUserAction('replay');
+          hasAutoPlayed = true;
+          if (isReduced()) {
+            jumpTo(1, false);
+          } else {
+            playFrom(0);
+          }
+        });
+
+        prevBtn.addEventListener('click', () => {
+          if (onUserAction) onUserAction('prev');
+          hasAutoPlayed = true;
+          const cur = currentDisplayStep();
+          jumpTo(Math.max(1, cur - 1), true);
+        });
+
+        nextBtn.addEventListener('click', () => {
+          if (onUserAction) onUserAction('next');
+          hasAutoPlayed = true;
+          const cur = currentDisplayStep();
+          if (cur < stepCount) jumpTo(cur + 1, true);
+        });
+
+        toggleBtn.addEventListener('click', togglePlay);
+
+        motionMQ.addEventListener('change', () => {
+          if (isReduced()) {
+            clearDiscrete();
+            playing = false;
+            tween = null;
+            ticker.stop();
+            pos = stepCount;
+            drawNow();
+          }
+        });
+
+        return {
+          playFrom,
+          pause,
+          jumpTo,
+          redraw: drawNow,
+          syncControls,
+          setPosImmediate(p) {
+            hasAutoPlayed = true;
+            clearDiscrete();
+            playing = false;
+            tween = null;
+            ticker.stop();
+            pos = clamp(p, 0, stepCount);
+            drawNow();
+          },
+          getState: () => ({ pos, playing, step: currentDisplayStep() })
+        };
+      }
+
+      // =========================================================================
+      // FIGURE 1: Two lanes (Alice & Bob) with collision-free routing
+      // =========================================================================
+      (() => {
+        const fig = document.getElementById('fig1');
+        const svg = document.getElementById('svg1');
+        const ctrl = document.getElementById('ctrl1');
+        const ruleDescEl = document.getElementById('fig1-rule-desc');
+        const narrationEl = document.getElementById('fig1-narration');
+        const scoreEl = document.getElementById('fig1-score');
+        const ruleBtns = Array.from(fig.querySelectorAll('.seg-btn'));
+
+        // Verified 6-lead stream (identical outcomes to SOURCES.md)
+        const LEADS = [
+          {
+            id: 1, a: 2, b: 28, tin: 'Mon 8 AM', ta: 'Mon 10 AM', tb: 'Tue 12 PM', rr: 'B', es: 'A', pt: 'A',
+            say: {
+              rr: "Lead 1: Bob's turn (28h wait vs Alice 2h) → Bob.",
+              es: 'Lead 1: Alice 2h wait vs Bob 28h → Alice.',
+              pt: 'Lead 1: even, Alice 2h wait vs Bob 28h → Alice.'
+            }
+          },
+          {
+            id: 2, a: 3, b: 8, tin: 'Wed 9 AM', ta: 'Wed 12 PM', tb: 'Wed 5 PM', rr: 'A', es: 'A', pt: 'B',
+            say: {
+              rr: "Lead 2: Alice's turn (3h wait vs Bob 8h) → Alice.",
+              es: 'Lead 2: Alice 3h wait vs Bob 8h → Alice.',
+              pt: 'Lead 2: Bob is behind, 8h wait is soon → Bob.'
+            }
+          },
+          {
+            id: 3, a: 2, b: 32, tin: 'Thu 8 AM', ta: 'Thu 10 AM', tb: 'Fri 4 PM', rr: 'B', es: 'A', pt: 'A',
+            say: {
+              rr: "Lead 3: Bob's turn (32h wait vs Alice 2h) → Bob.",
+              es: 'Lead 3: Alice 2h wait vs Bob 32h → Alice.',
+              pt: 'Lead 3: even, Alice 2h wait vs Bob 32h → Alice.'
+            }
+          },
+          {
+            id: 4, a: 2, b: 36, tin: 'Mon 7 AM', ta: 'Mon 9 AM', tb: 'Tue 7 PM', rr: 'A', es: 'A', pt: 'A',
+            say: {
+              rr: "Lead 4: Alice's turn (2h wait vs Bob 36h) → Alice.",
+              es: 'Lead 4: Alice 2h wait vs Bob 36h → Alice.',
+              pt: 'Lead 4: Bob is behind, but 36h wait is too long → Alice.'
+            }
+          },
+          {
+            id: 5, a: 3, b: 10, tin: 'Wed 9 AM', ta: 'Wed 12 PM', tb: 'Wed 7 PM', rr: 'B', es: 'A', pt: 'B',
+            say: {
+              rr: "Lead 5: Bob's turn (10h wait vs Alice 3h) → Bob.",
+              es: 'Lead 5: Alice 3h wait vs Bob 10h → Alice.',
+              pt: 'Lead 5: Bob is 1 behind his fair share (Alice has 2 more), 10h wait → Bob.'
+            }
+          },
+          {
+            id: 6, a: 3, b: 6, tin: 'Thu 10 AM', ta: 'Thu 1 PM', tb: 'Thu 4 PM', rr: 'A', es: 'A', pt: 'B',
+            say: {
+              rr: "Lead 6: Alice's turn (3h wait) → Alice. Done: 3–3 split, 13.0h avg.",
+              es: 'Lead 6: Alice 3h vs Bob 6h → Alice. Done: 2.5h avg, Bob got 0.',
+              pt: 'Lead 6: Bob is behind, 6h wait → Bob. Done: 3–3, 5.0h avg, max gap 2.'
+            }
+          }
+        ];
+
+        const RULE_INFO = {
+          rr: { name: 'Round robin',   desc: 'Bob, Alice, Bob, Alice, even if one of them is free much later.' },
+          es: { name: 'Soonest free',  desc: 'Whoever has the soonest open time gets the lead.' },
+          pt: { name: 'Points (mine)', desc: 'Whoever is faster gets it, unless the other rep is falling behind.' }
+        };
+        const RULE_ORDER = ['rr', 'es', 'pt'];
+
+        const H = 350;
+        const STAGE_Y = 4;
+        const STAGE_H = 52;
+        const LANE_Y = 72;
+        const LANE_H = 236;
+        const SLOT_TOP = 108;
+        const NOTE_Y = LANE_Y + LANE_H + 18;
+        const SLOT_H = 28;
+        const SLOT_GAP = 4;
+        const LAND_P = 0.48;
+
+        let W = 560;
+        let activeRule = isReduced() ? 'pt' : 'rr';
+        let autoShowcase = !isReduced();
+        let showcaseTimer = null;
+
+        function cancelShowcaseTimer() {
+          if (showcaseTimer) {
+            clearTimeout(showcaseTimer);
+            showcaseTimer = null;
+          }
+        }
+
+        // Top incoming lead box (text stays stable and unobstructed throughout each step)
+        const stageBg = el('rect', {
+          y: STAGE_Y, height: STAGE_H, rx: 8,
+          fill: 'var(--surface)', stroke: 'var(--border)', 'stroke-width': 1.4
+        });
+        const stageText = el('text', {
+          y: STAGE_Y + 21, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 600
+        }, '');
+        const stageText2 = el('text', {
+          y: STAGE_Y + 40, 'text-anchor': 'middle', 'font-size': 12.5, class: 'mono'
+        }, '');
+        svg.appendChild(stageBg);
+        svg.appendChild(stageText);
+        svg.appendChild(stageText2);
+
+        // Footnote: why the waits differ (time zones + busy calendars)
+        const noteText1 = el('text', { y: NOTE_Y, 'font-size': 11.5, class: 'muted' },
+          'All times are East Coast time. Alice works 9–5 ET.');
+        const noteText2 = el('text', { y: NOTE_Y + 15, 'font-size': 11.5, class: 'muted' },
+          'Bob works 9–5 PT (12–8 ET), and some of his days are full.');
+        svg.appendChild(noteText1);
+        svg.appendChild(noteText2);
+
+        // Two vertical lanes: Alice (left), Bob (right)
+        function buildLane(name) {
+          const g = el('g');
+          const box = el('rect', {
+            y: LANE_Y, height: LANE_H, rx: 10,
+            fill: 'var(--surface-alt)', stroke: 'var(--border)', 'stroke-width': 1.2
+          });
+          const headLine = el('line', {
+            y1: LANE_Y + 29, y2: LANE_Y + 29,
+            stroke: 'var(--border)', 'stroke-width': 1
+          });
+          const title = el('text', {
+            y: LANE_Y + 20, 'font-size': 14, 'font-weight': 700
+          }, name);
+          const count = el('text', {
+            y: LANE_Y + 20, 'text-anchor': 'end', 'font-size': 13, 'font-weight': 700, class: 'mono muted'
+          }, '0 leads');
+          g.appendChild(box);
+          g.appendChild(headLine);
+          g.appendChild(title);
+          g.appendChild(count);
+          svg.appendChild(g);
+          return { g, box, headLine, title, count };
+        }
+
+        const laneA = buildLane('Alice (East)');
+        const laneB = buildLane('Bob (West)');
+
+        // Empty slot guides inside each lane
+        const emptySlotsA = Array.from({ length: 6 }, (_, i) => {
+          const r = el('rect', {
+            y: SLOT_TOP + i * (SLOT_H + SLOT_GAP), height: SLOT_H, rx: 6,
+            fill: 'none', stroke: 'var(--grid)', 'stroke-width': 1, 'stroke-dasharray': '3 3'
+          });
+          svg.appendChild(r);
+          return r;
+        });
+        const emptySlotsB = Array.from({ length: 6 }, (_, i) => {
+          const r = el('rect', {
+            y: SLOT_TOP + i * (SLOT_H + SLOT_GAP), height: SLOT_H, rx: 6,
+            fill: 'none', stroke: 'var(--grid)', 'stroke-width': 1, 'stroke-dasharray': '3 3'
+          });
+          svg.appendChild(r);
+          return r;
+        });
+
+        // Clear center-channel path + routing pulse (never overlaps any text)
+        const routePath = el('path', {
+          fill: 'none', stroke: 'var(--tone-2)', 'stroke-width': 1.8,
+          'stroke-linecap': 'round', 'stroke-linejoin': 'round', opacity: 0
+        });
+        const routeDot = el('circle', {
+          r: 4.5, fill: 'var(--accent)', stroke: 'var(--surface)', 'stroke-width': 1.5, opacity: 0
+        });
+        svg.appendChild(routePath);
+        svg.appendChild(routeDot);
+
+        // Six lead cards (fade/slide cleanly into their destination slot without crossing text)
+        const cards = LEADS.map(() => {
+          const g = el('g', { opacity: 0 });
+          const rect = el('rect', {
+            height: SLOT_H, rx: 6,
+            fill: 'var(--surface)', stroke: 'var(--border)', 'stroke-width': 1.4
+          });
+          const leftTxt = el('text', {
+            x: 8, y: 18.5, 'font-size': 12.5, 'font-weight': 600
+          }, '');
+          const rightTxt = el('text', {
+            y: 18.5, 'text-anchor': 'end', 'font-size': 12.5, 'font-weight': 700, class: 'mono'
+          }, '');
+          g.appendChild(rect);
+          g.appendChild(leftTxt);
+          g.appendChild(rightTxt);
+          svg.appendChild(g);
+          return { g, rect, leftTxt, rightTxt };
+        });
+
+        function geom() {
+          const laneGap = W < 420 ? 18 : 26;
+          const laneW = (W - laneGap - 2) / 2;
+          const laneAX = 1;
+          const laneBX = 1 + laneW + laneGap;
+          const cardPad = W < 420 ? 6 : 8;
+          const cardW = laneW - cardPad * 2;
+          const stageW = Math.min(W - 2, 460);
+          const stageX = (W - stageW) / 2;
+          return { laneW, laneAX, laneBX, cardPad, cardW, stageX, stageW };
+        }
+
+        function syncRuleButtons() {
+          ruleBtns.forEach((b) => {
+            b.setAttribute('aria-pressed', String(b.dataset.rule === activeRule));
+          });
+          ruleDescEl.textContent = RULE_INFO[activeRule].desc;
+        }
+
+        function render(stepIdx, localP, dispIdx) {
+          const { laneW, laneAX, laneBX, cardPad, cardW } = geom();
+
+          // Pre-compute slot index inside Alice's and Bob's lanes
+          let slotCounterA = 0;
+          let slotCounterB = 0;
+          const slotIndexOf = LEADS.map((ld) => (ld[activeRule] === 'A' ? slotCounterA++ : slotCounterB++));
+
+          // Synchronous counting: counter & scoreboard update at the exact landing instant (localP >= LAND_P)
+          const landedThisStep = localP >= LAND_P;
+          const counted = landedThisStep ? stepIdx + 1 : stepIdx;
+
+          let aCount = 0;
+          let bCount = 0;
+          let waitSum = 0;
+          let maxGap = 0;
+          for (let i = 0; i < counted; i++) {
+            const ld = LEADS[i];
+            const who = ld[activeRule];
+            waitSum += who === 'A' ? ld.a : ld.b;
+            if (who === 'A') aCount++;
+            else bCount++;
+            maxGap = Math.max(maxGap, Math.abs(aCount - bCount));
+          }
+          const curGap = Math.abs(aCount - bCount);
+
+          // Incoming stage box & narration synced to dispIdx (cause starts with motion)
+          const dispLead = LEADS[dispIdx];
+          const dispWho = dispLead[activeRule];
+          const dispW = dispWho === 'A' ? dispLead.a : dispLead.b;
+          const dispSlow = dispW > 24;
+          const dispEndWarn = dispIdx === 5 && (activeRule === 'rr' || activeRule === 'es');
+
+          stageText.textContent = `Lead ${dispLead.id} comes in ${dispLead.tin}`;
+          stageText.setAttribute('fill', 'var(--ink)');
+          stageText2.textContent = `Alice free ${dispLead.ta} (${dispLead.a}h) · Bob free ${dispLead.tb} (${dispLead.b}h)`;
+          stageText2.setAttribute('fill', 'var(--ink)');
+          setAttrs(stageBg, {
+            fill: 'var(--surface)',
+            stroke: dispSlow ? 'var(--danger)' : (activeRule === 'pt' ? 'var(--accent)' : 'var(--tone-2)'),
+            'stroke-width': 1.5
+          });
+
+          narrationEl.textContent = dispLead.say[activeRule];
+          narrationEl.className = 'fig-narration' + (dispSlow || dispEndWarn ? ' is-warn' : (activeRule === 'pt' ? '' : ' is-muted'));
+
+          // Reset empty slot highlight borders
+          emptySlotsA.forEach((r) => setAttrs(r, { stroke: 'var(--grid)', 'stroke-width': 1 }));
+          emptySlotsB.forEach((r) => setAttrs(r, { stroke: 'var(--grid)', 'stroke-width': 1 }));
+
+          // Route pulse down clear center channel during localP 0..LAND_P
+          const curLead = LEADS[stepIdx];
+          const curWho = curLead[activeRule];
+          const curW = curWho === 'A' ? curLead.a : curLead.b;
+          const curSlow = curW > 24;
+          const curDestY = SLOT_TOP + slotIndexOf[stepIdx] * (SLOT_H + SLOT_GAP);
+          const curMidY = curDestY + SLOT_H / 2;
+          const midX = W / 2;
+          const laneInnerEdge = curWho === 'A' ? (laneAX + laneW - cardPad) : (laneBX + cardPad);
+          const pulseCol = curSlow ? 'var(--danger)' : (activeRule === 'pt' ? 'var(--accent)' : 'var(--tone-1)');
+
+          if (localP > 0.01 && localP < LAND_P) {
+            const targetGuide = curWho === 'A' ? emptySlotsA[slotIndexOf[stepIdx]] : emptySlotsB[slotIndexOf[stepIdx]];
+            setAttrs(targetGuide, { stroke: pulseCol, 'stroke-width': 1.5 });
+
+            const startY = STAGE_Y + STAGE_H + 1;
+            const d = `M ${midX.toFixed(1)} ${startY.toFixed(1)} V ${curMidY.toFixed(1)} H ${laneInnerEdge.toFixed(1)}`;
+            setAttrs(routePath, {
+              d,
+              stroke: pulseCol,
+              opacity: (Math.sin((localP / LAND_P) * Math.PI) * 0.75).toFixed(2)
+            });
+
+            // Dot moves vertically down the center channel (0..0.32), then turns into the slot (0.32..0.44)
+            const vT = clamp(localP / 0.30, 0, 1);
+            const hT = clamp((localP - 0.30) / 0.14, 0, 1);
+            const dotX = lerp(midX, laneInnerEdge, easeOutCubic(hT));
+            const dotY = lerp(startY, curMidY, easeInOutCubic(vT));
+            const dotOp = localP < 0.40 ? clamp(localP / 0.06, 0, 1) : clamp((LAND_P - localP) / 0.08, 0, 1);
+            setAttrs(routeDot, {
+              cx: dotX.toFixed(1),
+              cy: dotY.toFixed(1),
+              fill: pulseCol,
+              opacity: dotOp.toFixed(2)
+            });
+          } else {
+            routePath.setAttribute('opacity', '0');
+            routeDot.setAttribute('opacity', '0');
+          }
+
+          // Position and style all 6 lead cards (strictly inside their destination lane slots)
+          LEADS.forEach((ld, i) => {
+            const card = cards[i];
+            const who = ld[activeRule];
+            const w = who === 'A' ? ld.a : ld.b;
+            const slow = w > 24;
+            const destX = (who === 'A' ? laneAX : laneBX) + cardPad;
+            const destY = SLOT_TOP + slotIndexOf[i] * (SLOT_H + SLOT_GAP);
+
+            const isLanded = i < stepIdx || (i === stepIdx && landedThisStep);
+            const isEntering = i === stepIdx && !landedThisStep && localP > 0.28;
+
+            if (!isLanded && !isEntering) {
+              card.g.setAttribute('opacity', '0');
+              return;
+            }
+
+            let x = destX;
+            let op = 1;
+            if (isEntering) {
+              const enterT = easeOutCubic(clamp((localP - 0.28) / (LAND_P - 0.28), 0, 1));
+              const shift = (who === 'A' ? 10 : -10) * (1 - enterT);
+              x = destX + shift;
+              op = enterT;
+            }
+
+            card.g.setAttribute('transform', `translate(${x.toFixed(1)}, ${destY.toFixed(1)})`);
+            card.g.setAttribute('opacity', op.toFixed(2));
+
+            const narrow = W < 440;
+            card.leftTxt.textContent = `${narrow ? 'L' : 'Lead '}${ld.id} · ${who === 'A' ? ld.ta : ld.tb}`;
+            const wTxt = narrow ? `${w}h` : `${w}h wait`;
+            card.rightTxt.textContent = slow ? `! ${wTxt}` : wTxt;
+
+            if (slow) {
+              setAttrs(card.rect, {
+                fill: 'var(--danger-soft)',
+                stroke: 'var(--danger)',
+                'stroke-dasharray': '4 2',
+                'stroke-width': 1.5
+              });
+              card.leftTxt.setAttribute('fill', 'var(--ink)');
+              card.rightTxt.setAttribute('fill', 'var(--danger)');
+            } else if (activeRule === 'pt') {
+              setAttrs(card.rect, {
+                fill: 'var(--accent-soft)',
+                stroke: 'var(--accent)',
+                'stroke-dasharray': 'none',
+                'stroke-width': 1.4
+              });
+              card.leftTxt.setAttribute('fill', 'var(--ink)');
+              card.rightTxt.setAttribute('fill', 'var(--accent)');
+            } else {
+              setAttrs(card.rect, {
+                fill: 'var(--surface)',
+                stroke: 'var(--border)',
+                'stroke-dasharray': 'none',
+                'stroke-width': 1.3
+              });
+              card.leftTxt.setAttribute('fill', 'var(--ink)');
+              card.rightTxt.setAttribute('fill', 'var(--tone-1)');
+            }
+          });
+
+          // Lane headers & bad-outcome highlight (updated the instant each card lands)
+          const starved = counted === 6 && bCount === 0;
+          const bigGap = curGap >= 4;
+          laneA.count.textContent = `${aCount} ${aCount === 1 ? 'lead' : 'leads'}`;
+          laneB.count.textContent = `${bCount} ${bCount === 1 ? 'lead' : 'leads'}`;
+          laneA.count.setAttribute('fill', starved ? 'var(--danger)' : (activeRule === 'pt' && counted > 0 ? 'var(--accent)' : 'var(--muted)'));
+          laneB.count.setAttribute('fill', starved ? 'var(--danger)' : (activeRule === 'pt' && counted > 0 ? 'var(--accent)' : 'var(--muted)'));
+          setAttrs(laneB.box, {
+            stroke: starved ? 'var(--danger)' : 'var(--border)',
+            'stroke-dasharray': starved ? '4 3' : 'none'
+          });
+
+          // Scoreboard with explicit gap tracking
+          const avg = counted > 0 ? (waitSum / counted).toFixed(1) : '0.0';
+          const slowAvg = counted > 0 && parseFloat(avg) >= 12;
+          const splitClass = starved ? 'score-bad' : (activeRule === 'pt' && counted === 6 ? 'score-good' : '');
+          const gapClass = bigGap ? 'score-bad' : (activeRule === 'pt' && counted === 6 ? 'score-good' : '');
+          const avgClass = slowAvg ? 'score-bad' : (activeRule === 'pt' && counted === 6 ? 'score-good' : '');
+          const maxNote = counted > 0 ? ` (max ${maxGap})` : '';
+          scoreEl.innerHTML =
+            `<span>Alice <strong class="${splitClass}">${aCount}</strong></span>` +
+            `<span class="score-sep">·</span>` +
+            `<span>Bob <strong class="${splitClass}">${bCount}</strong></span>` +
+            `<span class="score-sep">·</span>` +
+            `<span>gap <strong class="${gapClass}">${curGap}</strong>${maxNote}</span>` +
+            `<span class="score-sep">·</span>` +
+            `<span>average wait <strong class="${avgClass}">${avg}h</strong></span>`;
+        }
+
+        const player = createStepPlayer({
+          figEl: fig,
+          ctrlEl: ctrl,
+          stepCount: LEADS.length,
+          stepDur: 2.3,
+          formatLabel: (s, total) => `${RULE_INFO[activeRule].name} · lead ${s} of ${total}`,
+          render,
+          onUserAction: () => {
+            autoShowcase = false;
+            cancelShowcaseTimer();
+          },
+          onSequenceEnd: () => {
+            if (!autoShowcase) return;
+            const curIdx = RULE_ORDER.indexOf(activeRule);
+            if (curIdx < RULE_ORDER.length - 1) {
+              cancelShowcaseTimer();
+              showcaseTimer = setTimeout(() => {
+                if (!autoShowcase) return;
+                activeRule = RULE_ORDER[curIdx + 1];
+                syncRuleButtons();
+                player.playFrom(0);
+              }, 900);
+            } else {
+              // Finished Points (mine): stop permanently on final state
+              autoShowcase = false;
+            }
+          }
+        });
+
+        function layout() {
+          setAttrs(svg, { viewBox: `0 0 ${W} ${H}` });
+          const { laneW, laneAX, laneBX, cardPad, cardW, stageX, stageW } = geom();
+
+          setAttrs(stageBg, { x: stageX.toFixed(1), width: stageW.toFixed(1) });
+          setAttrs(stageText, { x: (W / 2).toFixed(1), 'font-size': W < 400 ? 12.5 : 13 });
+          setAttrs(stageText2, { x: (W / 2).toFixed(1), 'font-size': W < 400 ? 11 : 12.5 });
+          setAttrs(noteText1, { x: 2 });
+          setAttrs(noteText2, { x: 2 });
+
+          setAttrs(laneA.box, { x: laneAX.toFixed(1), width: laneW.toFixed(1) });
+          setAttrs(laneA.headLine, { x1: laneAX.toFixed(1), x2: (laneAX + laneW).toFixed(1) });
+          setAttrs(laneA.title, { x: (laneAX + 10).toFixed(1) });
+          setAttrs(laneA.count, { x: (laneAX + laneW - 10).toFixed(1) });
+
+          setAttrs(laneB.box, { x: laneBX.toFixed(1), width: laneW.toFixed(1) });
+          setAttrs(laneB.headLine, { x1: laneBX.toFixed(1), x2: (laneBX + laneW).toFixed(1) });
+          setAttrs(laneB.title, { x: (laneBX + 10).toFixed(1) });
+          setAttrs(laneB.count, { x: (laneBX + laneW - 10).toFixed(1) });
+
+          emptySlotsA.forEach((r) => setAttrs(r, { x: (laneAX + cardPad).toFixed(1), width: cardW.toFixed(1) }));
+          emptySlotsB.forEach((r) => setAttrs(r, { x: (laneBX + cardPad).toFixed(1), width: cardW.toFixed(1) }));
+
+          cards.forEach((c) => {
+            setAttrs(c.rect, { width: cardW.toFixed(1) });
+            setAttrs(c.rightTxt, { x: (cardW - 8).toFixed(1) });
+          });
+
+          player.redraw();
+        }
+
+        ruleBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            autoShowcase = false;
+            cancelShowcaseTimer();
+            activeRule = btn.dataset.rule;
+            syncRuleButtons();
+            if (isReduced()) {
+              player.jumpTo(LEADS.length, false);
+            } else {
+              player.playFrom(0);
+            }
+          });
+        });
+
+        motionMQ.addEventListener('change', () => {
+          if (isReduced()) {
+            autoShowcase = false;
+            cancelShowcaseTimer();
+            activeRule = 'pt';
+            syncRuleButtons();
+            player.jumpTo(LEADS.length, false);
+          }
+        });
+
+        syncRuleButtons();
+        observeResize(svg, (w) => { W = w; layout(); });
+      })();
+
+      // =========================================================================
+      // FIGURE 2: Balance scale (Who gets this lead? 7 steps, autoplay stops at 5)
+      // =========================================================================
+      (() => {
+        const fig = document.getElementById('fig2');
+        const svg = document.getElementById('svg2');
+        const ctrl = document.getElementById('ctrl2');
+        const narrationEl = document.getElementById('fig2-narration');
+        const resultEl = document.getElementById('fig2-result');
+
+        // Exact hour-equivalent block sizes at the post's balanced setting
+        const SIZE_SOONER_4H = 4;
+        const SIZE_COAST = 12;
+        const SIZE_IDLE = 0; // Charlie's idle edge (1.3) is too small to see; left out, noted in the caption
+        const SIZE_BEHIND = 29;
+        const SIZE_SOONER_DAY = 24;
+
+        // Height scale: 5 px per hour-equivalent (max stack 36 * 5 = 180 px; 4h = 20 px; 1.3h = 6.5 px)
+        const PX_PER_UNIT = 5;
+        const MAX_TILT_DEG = 12;
+        const DEG_PER_UNIT = 0.8; // angle = clamp((rightLoad - leftLoad) * 0.8, -12, 12)
+
+        const STEPS = [
+          { say: 'Alice and Charlie are both free for this East Coast prospect.', tone: 'muted' },
+          { say: 'Alice can meet 4 hours sooner.', tone: 'muted' },
+          { say: "Alice is also on the prospect's coast.", tone: 'muted' },
+          { say: 'But Charlie is 1 lead behind.', tone: 'accent' },
+          { say: 'So Charlie gets the lead. Being 1 lead behind counts for more than a few hours.', tone: 'accent' }
+        ];
+
+        const H = 380;
+        const PIVOT_Y = 46;
+        const YOKE_Y = 30;
+        const PAN_Y = 224;
+        const CARD_Y = PAN_Y + 9;
+        const CARD_H = 50;
+        const BASE_Y = 370;
+
+        let W = 560;
+        let autoStopAt5 = !isReduced();
+        let player = null;
+
+        // Layer 1: Center stand (behind beam)
+        const standGroup = el('g');
+        const levelTick = el('line', {
+          y1: PIVOT_Y - 30, y2: PIVOT_Y - 22,
+          stroke: 'var(--muted)', 'stroke-width': 1.6, 'stroke-linecap': 'round'
+        });
+        const standPost = el('rect', {
+          y: PIVOT_Y, width: 6, height: BASE_Y - PIVOT_Y, rx: 3,
+          fill: 'var(--surface-alt)', stroke: 'var(--border)', 'stroke-width': 1.2
+        });
+        const standBase = el('rect', {
+          y: BASE_Y, height: 6, rx: 3,
+          fill: 'var(--border)'
+        });
+        standGroup.appendChild(levelTick);
+        standGroup.appendChild(standPost);
+        standGroup.appendChild(standBase);
+        svg.appendChild(standGroup);
+
+        // Layer 2: Rotating beam + pointer needle + end pins
+        const beamGroup = el('g');
+        const pointerNeedle = el('line', {
+          x1: 0, y1: -3, x2: 0, y2: -19,
+          stroke: 'var(--tone-1)', 'stroke-width': 2, 'stroke-linecap': 'round'
+        });
+        const beamBar = el('rect', {
+          y: -3.5, height: 7, rx: 3.5,
+          fill: 'var(--tone-1)'
+        });
+        const pinL = el('circle', {
+          cy: 0, r: 4.5, fill: 'var(--surface)', stroke: 'var(--tone-1)', 'stroke-width': 2
+        });
+        const pinR = el('circle', {
+          cy: 0, r: 4.5, fill: 'var(--surface)', stroke: 'var(--tone-1)', 'stroke-width': 2
+        });
+        beamGroup.appendChild(pointerNeedle);
+        beamGroup.appendChild(beamBar);
+        beamGroup.appendChild(pinL);
+        beamGroup.appendChild(pinR);
+        svg.appendChild(beamGroup);
+
+        // Center fulcrum cap (stays centered over pivot)
+        const pivotOuter = el('circle', {
+          cy: PIVOT_Y, r: 7.5, fill: 'var(--surface)', stroke: 'var(--tone-1)', 'stroke-width': 2.2
+        });
+        const pivotInner = el('circle', {
+          cy: PIVOT_Y, r: 2.6, fill: 'var(--tone-1)'
+        });
+        svg.appendChild(pivotOuter);
+        svg.appendChild(pivotInner);
+
+        // Layer 3: Hanging pans + rep cards + advantage blocks
+        function buildPan(repId, coast, statusTxt, statusAccent) {
+          const g = el('g');
+
+          // Stirrup hanger (rods sit outside the blocks so no line crosses any block or label)
+          const stem = el('line', {
+            x1: 0, y1: 5, x2: 0, y2: YOKE_Y,
+            stroke: 'var(--tone-2)', 'stroke-width': 1.6, 'stroke-linecap': 'round'
+          });
+          const yoke = el('line', {
+            y1: YOKE_Y, y2: YOKE_Y,
+            stroke: 'var(--border)', 'stroke-width': 1.4, 'stroke-linecap': 'round'
+          });
+          const rodL = el('line', {
+            y1: YOKE_Y, y2: PAN_Y,
+            stroke: 'var(--border)', 'stroke-width': 1.4
+          });
+          const rodR = el('line', {
+            y1: YOKE_Y, y2: PAN_Y,
+            stroke: 'var(--border)', 'stroke-width': 1.4
+          });
+
+          // Blocks container (drawn above pan shelf, inside rods)
+          const blocksG = el('g');
+
+          // Pan tray shelf
+          const tray = el('rect', {
+            y: PAN_Y, height: 5, rx: 2.5,
+            fill: 'var(--tone-1)'
+          });
+
+          // Hanging rep card below tray
+          const cardRect = el('rect', {
+            y: CARD_Y, height: CARD_H, rx: 8,
+            fill: 'var(--surface)', stroke: 'var(--border)', 'stroke-width': 1.4
+          });
+          const line1 = el('text', {
+            x: 0, y: CARD_Y + 21, 'text-anchor': 'middle', 'font-size': 14
+          });
+          const winStar = el('tspan', { fill: 'var(--accent)', 'font-weight': 700 }, '');
+          const nameSpan = el('tspan', { fill: 'var(--ink)', 'font-weight': 700 }, repId);
+          const coastSpan = el('tspan', { fill: 'var(--muted)', 'font-weight': 450, 'font-size': 13.5 }, ` · ${coast}`);
+          line1.appendChild(winStar);
+          line1.appendChild(nameSpan);
+          line1.appendChild(coastSpan);
+
+          const line2 = el('text', {
+            x: 0, y: CARD_Y + 40, 'text-anchor': 'middle', 'font-size': 13,
+            'font-weight': statusAccent ? 650 : 500,
+            fill: statusAccent ? 'var(--accent)' : 'var(--muted)'
+          }, statusTxt);
+
+          g.appendChild(stem);
+          g.appendChild(yoke);
+          g.appendChild(rodL);
+          g.appendChild(rodR);
+          g.appendChild(blocksG);
+          g.appendChild(tray);
+          g.appendChild(cardRect);
+          g.appendChild(line1);
+          g.appendChild(line2);
+          svg.appendChild(g);
+
+          return { g, stem, yoke, rodL, rodR, blocksG, tray, cardRect, winStar, nameSpan, coastSpan, line2 };
+        }
+
+        const panL = buildPan('Alice', 'East', 'even', false);
+        const panR = buildPan('Charlie', 'West', '1 lead behind', true);
+
+        // R1 Block 1: "4h sooner" (size 4) -> grows into "A day sooner" (size 24)
+        const blkSpeedG = el('g', { opacity: 0 });
+        const blkSpeedRect = el('rect', { rx: 4, fill: 'var(--tone-1)' });
+        const blkSpeedDash = el('rect', {
+          rx: 3, fill: 'none', stroke: 'var(--surface)',
+          'stroke-width': 1.3, 'stroke-dasharray': '5 3', opacity: 0
+        });
+        const blkSpeedLbl4h = el('text', {
+          x: 0, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 650, fill: 'var(--surface)'
+        }, '4h sooner');
+        const blkWhatIfG = el('g', { opacity: 0 });
+        const blkWhatIfBg = el('rect', {
+          x: -35, width: 70, height: 22, rx: 11,
+          fill: 'var(--surface)', opacity: 0.94
+        });
+        const blkWhatIfTxt = el('text', {
+          x: 0, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 700, fill: 'var(--tone-1)'
+        }, 'What if');
+        blkWhatIfG.appendChild(blkWhatIfBg);
+        blkWhatIfG.appendChild(blkWhatIfTxt);
+        const blkSpeedLblDay = el('text', {
+          x: 0, 'text-anchor': 'middle', 'font-size': 13.5, 'font-weight': 700, fill: 'var(--surface)', opacity: 0
+        }, 'A day sooner');
+        blkSpeedG.appendChild(blkSpeedRect);
+        blkSpeedG.appendChild(blkSpeedDash);
+        blkSpeedG.appendChild(blkSpeedLbl4h);
+        blkSpeedG.appendChild(blkWhatIfG);
+        blkSpeedG.appendChild(blkSpeedLblDay);
+        panL.blocksG.appendChild(blkSpeedG);
+
+        // R1 Block 2: "Same coast" (size 12)
+        const blkCoastG = el('g', { opacity: 0 });
+        const blkCoastRect = el('rect', {
+          rx: 4, fill: 'var(--tone-3)', stroke: 'var(--tone-2)', 'stroke-width': 1.4
+        });
+        const blkCoastLbl = el('text', {
+          x: 0, 'text-anchor': 'middle', 'font-size': 13.5, 'font-weight': 650, fill: 'var(--ink)'
+        }, 'Same coast');
+        blkCoastG.appendChild(blkCoastRect);
+        blkCoastG.appendChild(blkCoastLbl);
+        panL.blocksG.appendChild(blkCoastG);
+
+        // R3 Block 1: "Idle longer" sliver (size 1.3) with native tooltip/title
+        const blkIdleG = el('g', { opacity: 0 });
+        blkIdleG.appendChild(el('title', {}, 'Idle longer'));
+        const blkIdleRect = el('rect', {
+          rx: 2, fill: 'var(--tone-2)'
+        });
+        blkIdleG.appendChild(blkIdleRect);
+        // Idle sliver not drawn (SIZE_IDLE = 0).
+
+        // R3 Block 2: "1 lead behind" (size 29) in accent colour
+        const blkBehindG = el('g', { opacity: 0 });
+        const blkBehindRect = el('rect', {
+          rx: 4, fill: 'var(--accent)'
+        });
+        const blkBehindLbl = el('text', {
+          x: 0, 'text-anchor': 'middle', 'font-size': 13.5, 'font-weight': 700, fill: 'var(--accent-ink)'
+        }, '1 lead behind');
+        blkBehindG.appendChild(blkBehindRect);
+        blkBehindG.appendChild(blkBehindLbl);
+        panR.blocksG.appendChild(blkBehindG);
+
+        function geom() {
+          const cx = W / 2;
+          const narrow = W < 440;
+          const panGap = narrow ? 30 : Math.min(88, Math.round(W * 0.13));
+          const panW = narrow
+            ? Math.floor((W - panGap - 14) / 2)
+            : Math.min(212, Math.floor((W - panGap - 40) / 2));
+          const cardW = panW + 4;
+          const blockW = panW - 14;
+          const armLen = (panW + panGap) / 2;
+          const baseW = narrow ? 74 : 112;
+          return { cx, panW, cardW, blockW, armLen, baseW };
+        }
+
+        function stepP(idx, curStepIdx, localP) {
+          if (idx < curStepIdx) return 1;
+          if (idx > curStepIdx) return 0;
+          return localP;
+        }
+
+        function render(stepIdx, localP, dispIdx) {
+
+          const { cx, blockW, armLen } = geom();
+          const p1 = stepP(1, stepIdx, localP);
+          const p2 = stepP(2, stepIdx, localP);
+          const p3 = stepP(3, stepIdx, localP);
+          const p4 = stepP(4, stepIdx, localP);
+          // The "what if" steps (6-7) were cut; their phases stay at zero
+          const p5 = 0;
+          const p6 = 0;
+
+          // Narration changes as soon as the step begins
+          const curStep = STEPS[dispIdx];
+          narrationEl.textContent = curStep.say;
+          narrationEl.className = 'fig-narration' + (curStep.tone === 'muted' ? ' is-muted' : '');
+
+          // Sequential phases: block drops/grows first, then the beam responds
+          const dropSpeed = easeOutCubic(clamp(p1 / 0.36, 0, 1));
+          const tiltSpeed = easeInOutCubic(clamp((p1 - 0.36) / 0.36, 0, 1));
+
+          const dropCoast = easeOutCubic(clamp(p2 / 0.36, 0, 1));
+          const tiltCoast = easeInOutCubic(clamp((p2 - 0.36) / 0.36, 0, 1));
+
+          const dropIdle = easeOutCubic(clamp(p3 / 0.14, 0, 1));
+          const dropBehind = easeOutCubic(clamp((p3 - 0.14) / 0.30, 0, 1));
+          const tiltR3 = easeInOutCubic(clamp((p3 - 0.44) / 0.36, 0, 1));
+
+          const winR3P = stepIdx >= 4 ? easeOutCubic(clamp(p4 / 0.34, 0, 1)) : 0;
+
+          const growDay = easeInOutCubic(clamp((p5 - 0.08) / 0.40, 0, 1));
+          const tiltDay = easeInOutCubic(clamp((p5 - 0.48) / 0.34, 0, 1));
+
+          const winR1P = stepIdx === 6 ? easeOutCubic(clamp(p6 / 0.34, 0, 1)) : 0;
+
+          // Effective loads for tilt angle: angle = clamp((right - left) * 0.8, -12, 12)
+          const leftLoad = SIZE_SOONER_4H * tiltSpeed
+            + SIZE_COAST * tiltCoast
+            + (SIZE_SOONER_DAY - SIZE_SOONER_4H) * tiltDay;
+          const rightLoad = (SIZE_IDLE + SIZE_BEHIND) * tiltR3;
+          const angleDeg = clamp((rightLoad - leftLoad) * DEG_PER_UNIT, -MAX_TILT_DEG, MAX_TILT_DEG);
+          const rad = (angleDeg * Math.PI) / 180;
+
+          // Rotate beam around center pivot; keep hanging assemblies upright at beam endpoints
+          beamGroup.setAttribute('transform', `translate(${cx.toFixed(1)}, ${PIVOT_Y}) rotate(${angleDeg.toFixed(2)})`);
+          const lx = cx - armLen * Math.cos(rad);
+          const ly = PIVOT_Y - armLen * Math.sin(rad);
+          const rx = cx + armLen * Math.cos(rad);
+          const ry = PIVOT_Y + armLen * Math.sin(rad);
+          panL.g.setAttribute('transform', `translate(${lx.toFixed(1)}, ${ly.toFixed(1)})`);
+          panR.g.setAttribute('transform', `translate(${rx.toFixed(1)}, ${ry.toFixed(1)})`);
+
+          // R1 Block 1 ("4h sooner" -> grows smoothly into "A day sooner")
+          const hSpeed = lerp(SIZE_SOONER_4H, SIZE_SOONER_DAY, growDay) * PX_PER_UNIT;
+          const ySpeed = PAN_Y - hSpeed - (1 - dropSpeed) * 22;
+          blkSpeedG.setAttribute('opacity', p1 > 0.001 ? clamp(dropSpeed * 1.4, 0, 1).toFixed(2) : '0');
+          setAttrs(blkSpeedRect, {
+            x: (-blockW / 2).toFixed(1),
+            y: ySpeed.toFixed(1),
+            width: blockW.toFixed(1),
+            height: hSpeed.toFixed(1)
+          });
+          setAttrs(blkSpeedDash, {
+            x: (-blockW / 2 + 3).toFixed(1),
+            y: (ySpeed + 3).toFixed(1),
+            width: Math.max(0, blockW - 6).toFixed(1),
+            height: Math.max(0, hSpeed - 6).toFixed(1),
+            opacity: (growDay * 0.55).toFixed(2)
+          });
+
+          const op4h = 1 - clamp(growDay / 0.42, 0, 1);
+          const opDay = clamp((growDay - 0.45) / 0.35, 0, 1);
+          const midSpeedY = ySpeed + hSpeed / 2;
+          setAttrs(blkSpeedLbl4h, { y: (midSpeedY + 4.5).toFixed(1), opacity: op4h.toFixed(2) });
+          setAttrs(blkWhatIfG, { opacity: opDay.toFixed(2) });
+          setAttrs(blkWhatIfBg, { y: (midSpeedY - 25).toFixed(1) });
+          setAttrs(blkWhatIfTxt, { y: (midSpeedY - 9.5).toFixed(1) });
+          setAttrs(blkSpeedLblDay, { y: (midSpeedY + 19).toFixed(1), opacity: opDay.toFixed(2) });
+
+          // R1 Block 2 ("Same coast") rests cleanly on top of the speed block
+          const hCoast = SIZE_COAST * PX_PER_UNIT;
+          const yCoast = PAN_Y - hSpeed - hCoast - (1 - dropCoast) * 22;
+          blkCoastG.setAttribute('opacity', p2 > 0.001 ? clamp(dropCoast * 1.4, 0, 1).toFixed(2) : '0');
+          setAttrs(blkCoastRect, {
+            x: (-blockW / 2).toFixed(1),
+            y: yCoast.toFixed(1),
+            width: blockW.toFixed(1),
+            height: hCoast.toFixed(1)
+          });
+          setAttrs(blkCoastLbl, { y: (yCoast + hCoast / 2 + 4.5).toFixed(1) });
+
+          // R3 Block 1 ("Idle longer" sliver)
+          const hIdle = SIZE_IDLE * PX_PER_UNIT;
+          const yIdle = PAN_Y - hIdle - (1 - dropIdle) * 10;
+          blkIdleG.setAttribute('opacity', p3 > 0.001 ? clamp(dropIdle * 1.6, 0, 1).toFixed(2) : '0');
+          setAttrs(blkIdleRect, {
+            x: (-blockW / 2).toFixed(1),
+            y: yIdle.toFixed(1),
+            width: blockW.toFixed(1),
+            height: hIdle.toFixed(1)
+          });
+
+          // R3 Block 2 ("1 lead behind") rests cleanly on top of the idle sliver
+          const hBehind = SIZE_BEHIND * PX_PER_UNIT;
+          const yBehind = PAN_Y - hIdle - hBehind - (1 - dropBehind) * 20;
+          blkBehindG.setAttribute('opacity', p3 > 0.14 ? clamp(dropBehind * 1.4, 0, 1).toFixed(2) : '0');
+          setAttrs(blkBehindRect, {
+            x: (-blockW / 2).toFixed(1),
+            y: yBehind.toFixed(1),
+            width: blockW.toFixed(1),
+            height: hBehind.toFixed(1)
+          });
+          setAttrs(blkBehindLbl, { y: (yBehind + hBehind / 2 + 4.5).toFixed(1) });
+
+          // Winner highlight on hanging rep cards (accent for winner, neutral for the other)
+          const r3Wins = winR3P > 0.25;
+          const r1Wins = winR1P > 0.25;
+
+          setAttrs(panR.cardRect, {
+            fill: r3Wins ? 'var(--accent-soft)' : 'var(--surface)',
+            stroke: r3Wins ? 'var(--accent)' : 'var(--border)',
+            'stroke-width': r3Wins ? 1.8 : 1.4,
+            'stroke-dasharray': 'none'
+          });
+          panR.tray.setAttribute('fill', r3Wins ? 'var(--accent)' : 'var(--tone-1)');
+          panR.winStar.textContent = r3Wins ? '★ ' : '';
+          panR.nameSpan.setAttribute('fill', r3Wins ? 'var(--accent)' : 'var(--ink)');
+
+          setAttrs(panL.cardRect, {
+            fill: r1Wins ? 'var(--accent-soft)' : 'var(--surface)',
+            stroke: r1Wins ? 'var(--accent)' : 'var(--border)',
+            'stroke-width': r1Wins ? 1.8 : 1.4,
+            'stroke-dasharray': r1Wins ? '5 3' : 'none'
+          });
+          panL.tray.setAttribute('fill', r1Wins ? 'var(--accent)' : 'var(--tone-1)');
+          panL.winStar.textContent = r1Wins ? '★ ' : '';
+          panL.nameSpan.setAttribute('fill', r1Wins ? 'var(--accent)' : 'var(--ink)');
+
+          // Result line below the scale (accent for winner, neutral otherwise; What if tag on steps 6–7)
+          if (dispIdx === 4) {
+            resultEl.className = 'f2-result is-winner';
+            resultEl.innerHTML = '<span class="f2-res-win">★ Charlie gets the lead</span>';
+          } else if (dispIdx === 6) {
+            resultEl.className = 'f2-result is-winner is-whatif';
+            resultEl.innerHTML = '<span class="f2-whatif-tag">What if</span> <span class="f2-res-win">★ Alice gets the lead</span>';
+          } else if (dispIdx === 5) {
+            resultEl.className = 'f2-result is-whatif';
+            resultEl.innerHTML = '<span class="f2-whatif-tag">What if</span> <span class="f2-res-muted">Scale tips back to Alice</span>';
+          } else if (dispIdx === 0) {
+            resultEl.className = 'f2-result';
+            resultEl.innerHTML = '<span class="f2-res-muted">Scale starts level</span>';
+          } else if (dispIdx === 1) {
+            resultEl.className = 'f2-result';
+            resultEl.innerHTML = '<span class="f2-res-muted">Tilting slightly to Alice</span>';
+          } else if (dispIdx === 2) {
+            resultEl.className = 'f2-result';
+            resultEl.innerHTML = '<span class="f2-res-muted">Tilting further to Alice</span>';
+          } else {
+            resultEl.className = 'f2-result';
+            resultEl.innerHTML = '<span class="f2-res-muted">Tilting to Charlie</span>';
+          }
+        }
+
+        player = createStepPlayer({
+          figEl: fig,
+          ctrlEl: ctrl,
+          stepCount: STEPS.length,
+          stepDur: 2.3,
+          formatLabel: (s, total) => `Step ${s} of ${total}`,
+          render,
+          onUserAction: () => {
+            autoStopAt5 = false;
+          }
+        });
+
+        function layoutPan(pan, panW, cardW) {
+          const halfPan = panW / 2;
+          const halfCard = cardW / 2;
+          setAttrs(pan.yoke, { x1: (-halfPan).toFixed(1), x2: halfPan.toFixed(1) });
+          setAttrs(pan.rodL, { x1: (-halfPan).toFixed(1), x2: (-halfPan).toFixed(1) });
+          setAttrs(pan.rodR, { x1: halfPan.toFixed(1), x2: halfPan.toFixed(1) });
+          setAttrs(pan.tray, { x: (-halfCard).toFixed(1), width: cardW.toFixed(1) });
+          setAttrs(pan.cardRect, { x: (-halfCard).toFixed(1), width: cardW.toFixed(1) });
+        }
+
+        function layout() {
+          setAttrs(svg, { viewBox: `0 0 ${W} ${H}` });
+          const { cx, panW, cardW, armLen, baseW } = geom();
+
+          setAttrs(levelTick, { x1: cx.toFixed(1), x2: cx.toFixed(1) });
+          setAttrs(standPost, { x: (cx - 3).toFixed(1) });
+          setAttrs(standBase, { x: (cx - baseW / 2).toFixed(1), width: baseW.toFixed(1) });
+
+          setAttrs(beamBar, { x: (-armLen).toFixed(1), width: (armLen * 2).toFixed(1) });
+          setAttrs(pinL, { cx: (-armLen).toFixed(1) });
+          setAttrs(pinR, { cx: armLen.toFixed(1) });
+          setAttrs(pivotOuter, { cx: cx.toFixed(1) });
+          setAttrs(pivotInner, { cx: cx.toFixed(1) });
+
+          layoutPan(panL, panW, cardW);
+          layoutPan(panR, panW, cardW);
+
+          player.redraw();
+        }
+
+        observeResize(svg, (w) => { W = w; layout(); });
+      })();
+
+      // =========================================================================
+      // FIGURE 3: The 3-lead pause (Local Cal.com lab sequence, 7 steps)
+      // =========================================================================
+      (() => {
+        const fig = document.getElementById('fig3');
+        if (!fig) return;
+        const svg = document.getElementById('svg3');
+        const ctrl = document.getElementById('ctrl3');
+        const narrationEl = document.getElementById('fig3-narration');
+
+        // Exact local Cal.com lab sequence (calcom-lab/LAB-RESULTS.md)
+        const SLOTS = ['9:00', '9:15', '9:30', '9:45', '11:00', '11:15'];
+        const STEPS = [
+          { type: 'book', slotIdx: 0, col: 0, stackRow: 0, label: '9:00',  say: "9:00 goes to Alice because she's the only one free. She's now 1 ahead of Bob and Charlie.", tone: 'muted' },
+          { type: 'book', slotIdx: 1, col: 0, stackRow: 1, label: '9:15',  say: "9:15 goes to Alice too. She's now 2 ahead.", tone: 'muted' },
+          { type: 'book', slotIdx: 2, col: 0, stackRow: 2, label: '9:30',  say: "9:30 goes to Alice again. She's 3 ahead now, so she gets paused.", tone: 'warn' },
+          { type: 'hide', slotIdx: 3, col: -1, stackRow: -1, label: '9:45', say: "9:45 is hidden because Alice is the only one free and she's paused.", tone: 'warn' },
+          { type: 'book', slotIdx: 4, col: 1, stackRow: 0, label: '11:00', say: '11:00 goes to Bob. Alice is still 3 ahead of Charlie, so she stays paused.', tone: 'warn' },
+          { type: 'book', slotIdx: 5, col: 2, stackRow: 0, label: '11:15', say: '11:15 goes to Charlie. Now even the rep furthest behind has 1 lead.', tone: 'muted' },
+          { type: 'unlock', slotIdx: -1, col: -1, stackRow: -1, label: '', say: "Alice can now have up to 1 + 3 = 4 leads. Alice is only 2 ahead, so she's unpaused and 9:45 opens back up.", tone: 'accent' }
+        ];
+
+        const H = 294;
+        const BASE_Y = 184;
+        const UNIT = 30;
+        const LAND_P = 0.48;
+        let W = 560;
+
+        const defs = el('defs');
+        const pausePat = el('pattern', {
+          id: 'pauseHatch', width: 7, height: 7, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)'
+        });
+        pausePat.appendChild(el('line', { x1: 0, y1: 0, x2: 0, y2: 7, stroke: 'var(--danger)', 'stroke-width': 1.4, opacity: 0.25 }));
+        defs.appendChild(pausePat);
+        svg.appendChild(defs);
+
+        // Layer 1: Columns & baseline (tall enough for 4 leads so risen limit line never floats in empty air)
+        const baseLine = el('line', { x1: 8, y1: BASE_Y, y2: BASE_Y, stroke: 'var(--border)', 'stroke-width': 1.5 });
+        svg.appendChild(baseLine);
+
+        const colNames = ['Alice', 'Bob', 'Charlie'];
+        const colBgs = colNames.map((name, i) => {
+          const rect = el('rect', {
+            y: BASE_Y - UNIT * 4 - 4, height: UNIT * 4 + 4, rx: 8,
+            fill: 'var(--surface-alt)', stroke: 'var(--border)', 'stroke-width': 1
+          });
+          const label = el('text', {
+            y: BASE_Y + 20, 'text-anchor': 'middle', 'font-size': 13.5, 'font-weight': 700
+          }, `${name} · 0`);
+          svg.appendChild(rect);
+          svg.appendChild(label);
+          return { name, rect, label, idx: i };
+        });
+
+        // Layer 2: Bottom strip ("Times used in the test") - painted BELOW flying blocks!
+        const stripLabel = el('text', { x: 4, y: 230, 'font-size': 12.5, class: 'muted' }, 'Times used in the test (shown to prospects)');
+        svg.appendChild(stripLabel);
+
+        const stripPills = SLOTS.map((lbl) => {
+          const g = el('g');
+          const rect = el('rect', { y: 240, height: 42, rx: 6, fill: 'var(--surface)', stroke: 'var(--border)', 'stroke-width': 1.2 });
+          const text = el('text', { y: 257, 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 650, class: 'mono', fill: 'var(--ink)' }, lbl);
+          const sub = el('text', { y: 274, 'text-anchor': 'middle', 'font-size': 11.5, 'font-weight': 550, fill: 'var(--muted)' }, 'open');
+          const strike = el('line', { y1: 253, y2: 253, stroke: 'var(--danger)', 'stroke-width': 1.8, 'stroke-linecap': 'round', opacity: 0 });
+          g.appendChild(rect);
+          g.appendChild(text);
+          g.appendChild(sub);
+          g.appendChild(strike);
+          svg.appendChild(g);
+          return { lbl, g, rect, text, sub, strike };
+        });
+
+        // Layer 3: Limit line anchored to lowest stack (floor -> floor + 3) + Paused badge
+        const limitGroup = el('g');
+        const floorLine = el('line', {
+          x1: 8, y1: UNIT * 3, y2: UNIT * 3,
+          stroke: 'var(--muted)', 'stroke-width': 1.2, 'stroke-dasharray': '2 3'
+        });
+        const limitLine = el('line', {
+          x1: 8, y1: 0, y2: 0,
+          stroke: 'var(--muted)', 'stroke-width': 1.6, 'stroke-dasharray': '5 4'
+        });
+        const bracketPath = el('path', {
+          fill: 'none', stroke: 'var(--muted)', 'stroke-width': 1.6, 'stroke-linecap': 'round'
+        });
+        const bracketPlus = el('text', {
+          y: UNIT * 1.5 + 4, 'font-size': 12.5, 'font-weight': 700, class: 'mono', fill: 'var(--muted)'
+        }, '+3');
+        const limitLabel = el('text', {
+          y: -8, 'font-size': 12.5, 'font-weight': 650, fill: 'var(--muted)',
+          'paint-order': 'stroke', stroke: 'var(--bg)', 'stroke-width': 3, 'stroke-linejoin': 'round'
+        }, 'limit = rep furthest behind + 3');
+        limitGroup.appendChild(floorLine);
+        limitGroup.appendChild(limitLine);
+        limitGroup.appendChild(bracketPath);
+        limitGroup.appendChild(bracketPlus);
+        limitGroup.appendChild(limitLabel);
+        svg.appendChild(limitGroup);
+
+        const pauseBadge = el('g', { opacity: 0 });
+        const lockBody = el('rect', { x: -34, y: -9, width: 9, height: 7, rx: 1.5, fill: 'var(--danger)' });
+        const lockArc = el('path', { d: 'M -32 -9 v -3 a 2.5 2.5 0 0 1 5 0 v 3', fill: 'none', stroke: 'var(--danger)', 'stroke-width': 1.6 });
+        const pauseText = el('text', { x: -20, y: -2, 'font-size': 13, 'font-weight': 700, fill: 'var(--danger)' }, 'Paused');
+        pauseBadge.appendChild(lockArc);
+        pauseBadge.appendChild(lockBody);
+        pauseBadge.appendChild(pauseText);
+        svg.appendChild(pauseBadge);
+
+        // Layer 4 (TOP): Booked blocks - always fly ABOVE strip pills, columns, and limit line!
+        const blocksLayer = el('g');
+        svg.appendChild(blocksLayer);
+
+        const blocks = STEPS.filter((s) => s.type === 'book').map((st) => {
+          const g = el('g', { opacity: 0 });
+          const rect = el('rect', { height: 26, rx: 5, fill: 'var(--tone-1)' });
+          const hatch = el('rect', { height: 26, rx: 5, fill: 'url(#pauseHatch)', opacity: 0 });
+          const label = el('text', {
+            y: 17.5, 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 650, class: 'mono', fill: 'var(--surface)'
+          }, st.label);
+          g.appendChild(rect);
+          g.appendChild(hatch);
+          g.appendChild(label);
+          blocksLayer.appendChild(g);
+          return { st, stepIndex: STEPS.indexOf(st), g, rect, hatch, label };
+        });
+
+        function geom() {
+          const bracketSpace = 34;
+          const colsAreaW = W - bracketSpace - 8;
+          const gap = W < 420 ? 10 : 20;
+          const colW = Math.min(118, (colsAreaW - gap * 2) / 3);
+          const totalColsW = colW * 3 + gap * 2;
+          const startX = Math.max(4, (colsAreaW - totalColsW) / 2 + 2);
+          const colX = (i) => startX + i * (colW + gap);
+          const bracketX = startX + totalColsW + 8;
+
+          const stripGap = W < 420 ? 4 : 8;
+          const pillW = (W - 8 - stripGap * (SLOTS.length - 1)) / SLOTS.length;
+          const pillX = (i) => 4 + i * (pillW + stripGap);
+          return { colW, colX, startX, totalColsW, bracketX, pillW, pillX };
+        }
+
+        function stepProgress(idx, curStepIdx, localP) {
+          if (idx < curStepIdx) return 1;
+          if (idx > curStepIdx) return 0;
+          return localP;
+        }
+
+        function render(stepIdx, localP, dispIdx) {
+          const { colW, colX, pillW, pillX } = geom();
+          const bw = colW - 10;
+
+          const curDisp = STEPS[dispIdx];
+          narrationEl.textContent = curDisp.say;
+          narrationEl.className = 'fig-narration' + (curDisp.tone === 'warn' ? ' is-warn' : (curDisp.tone === 'muted' ? ' is-muted' : ''));
+
+          // Step progress per step 0..6
+          const p = STEPS.map((_, idx) => stepProgress(idx, stepIdx, localP));
+
+          // Rep A pauses the exact instant 9:30 lands (Step 2, localP >= LAND_P)
+          // and starts unlocking immediately when Step 6 (step 7 of 7) begins!
+          const unlockP = easeInOutCubic(clamp(p[6] / 0.48, 0, 1));
+          const isPaused = p[2] >= LAND_P && p[6] < 0.08;
+          const pauseFade = p[2] < LAND_P ? 0 : (1 - easeOutCubic(clamp(p[6] / 0.30, 0, 1)));
+
+          // Floor rises from 0 to 1 during Step 7 (p[6]: 0..0.48)
+          const limitTopY = BASE_Y - UNIT * 3 - unlockP * UNIT;
+          limitGroup.setAttribute('transform', `translate(0, ${limitTopY.toFixed(1)})`);
+
+          const limCol = pauseFade > 0.35 ? 'var(--danger)' : 'var(--muted)';
+          limitLine.setAttribute('stroke', limCol);
+          floorLine.setAttribute('stroke', unlockP > 0.05 ? 'var(--tone-1)' : 'var(--border)');
+          bracketPath.setAttribute('stroke', limCol);
+          bracketPlus.setAttribute('fill', limCol);
+          limitLabel.setAttribute('fill', limCol);
+
+          // Rep A paused column box & badge
+          setAttrs(colBgs[0].rect, {
+            fill: pauseFade > 0.35 ? 'var(--danger-soft)' : 'var(--surface-alt)',
+            stroke: pauseFade > 0.35 ? 'var(--danger)' : 'var(--border)',
+            'stroke-dasharray': pauseFade > 0.35 ? '4 3' : 'none',
+            'stroke-width': pauseFade > 0.35 ? 1.5 : 1
+          });
+          pauseBadge.setAttribute('opacity', pauseFade.toFixed(2));
+
+          // Update column counts strictly when each block lands (p >= LAND_P)
+          const counts = [0, 0, 0];
+          blocks.forEach((blk) => {
+            if (p[blk.stepIndex] >= LAND_P) counts[blk.st.col]++;
+          });
+          colBgs.forEach((c, i) => {
+            c.label.textContent = `${c.name} · ${counts[i]}`;
+            c.label.setAttribute('fill', i === 0 && pauseFade > 0.35 ? 'var(--danger)' : 'var(--ink)');
+          });
+
+          // Animate blocks (all booked blocks share one consistent neutral colour: var(--tone-1))
+          blocks.forEach((blk) => {
+            const sp = p[blk.stepIndex];
+            if (sp <= 0.001) {
+              blk.g.setAttribute('opacity', '0');
+              return;
+            }
+            const destX = colX(blk.st.col) + 5;
+            const destY = BASE_Y - (blk.st.stackRow + 1) * UNIT + 2;
+            const fromX = pillX(blk.st.slotIdx) + (pillW - bw) / 2;
+            const fromY = 246;
+
+            const moveP = easeInOutCubic(clamp(sp / LAND_P, 0, 1));
+            const arcLift = Math.sin(moveP * Math.PI) * 20;
+            const x = lerp(fromX, destX, moveP);
+            const y = lerp(fromY, destY, moveP) - arcLift;
+
+            blk.g.setAttribute('transform', `translate(${x.toFixed(1)}, ${y.toFixed(1)})`);
+            const isDimA = blk.st.col === 0 && pauseFade > 0.35;
+            const entryOp = clamp(sp / 0.08, 0, 1);
+            blk.g.setAttribute('opacity', (entryOp * lerp(1, 0.62, blk.st.col === 0 ? pauseFade : 0)).toFixed(2));
+            blk.rect.setAttribute('fill', 'var(--tone-1)');
+            blk.label.setAttribute('fill', 'var(--surface)');
+            blk.hatch.setAttribute('opacity', isDimA ? '1' : '0');
+          });
+
+          // Bottom strip pills: clearly distinguish open, taken (booked), and hidden (9:45 while A is paused)
+          const hideStrikeIn = easeOutCubic(clamp(p[3] / 0.45, 0, 1));
+          const hideActive = hideStrikeIn * (1 - easeOutCubic(clamp(p[6] / 0.35, 0, 1)));
+
+          stripPills.forEach((pill, i) => {
+            if (i === 3) {
+              // 9:45: hidden while Rep A is paused (Step 4..6), restored to open when Rep A unlocks (Step 7)
+              const hiddenNow = hideActive > 0.15;
+              setAttrs(pill.rect, {
+                fill: hiddenNow ? 'var(--danger-soft)' : 'var(--surface)',
+                stroke: hiddenNow ? 'var(--danger)' : 'var(--border)',
+                'stroke-dasharray': hiddenNow ? '3 2' : 'none',
+                opacity: '1'
+              });
+              pill.text.setAttribute('fill', hiddenNow ? 'var(--danger)' : 'var(--ink)');
+              pill.text.setAttribute('opacity', hiddenNow ? '0.78' : '1');
+              pill.sub.textContent = hiddenNow ? 'hidden' : 'open';
+              pill.sub.setAttribute('fill', hiddenNow ? 'var(--danger)' : 'var(--muted)');
+              const len = Math.max(10, pillW - 12);
+              setAttrs(pill.strike, {
+                opacity: hiddenNow ? hideActive.toFixed(2) : '0',
+                'stroke-dasharray': len.toFixed(1),
+                'stroke-dashoffset': (len * (1 - hideActive)).toFixed(1)
+              });
+            } else {
+              const sIdx = STEPS.findIndex((st) => st.slotIdx === i);
+              const sp = p[sIdx];
+              const inFlight = sp > 0.001 && sp < LAND_P;
+              const taken = sp >= LAND_P;
+              if (taken) {
+                setAttrs(pill.rect, {
+                  fill: 'var(--surface-alt)',
+                  stroke: 'var(--grid)',
+                  'stroke-dasharray': 'none',
+                  opacity: '0.65'
+                });
+                pill.text.setAttribute('fill', 'var(--muted)');
+                pill.text.setAttribute('opacity', '0.62');
+                pill.sub.textContent = 'taken';
+                pill.sub.setAttribute('fill', 'var(--muted)');
+                pill.sub.setAttribute('opacity', '0.85');
+              } else if (inFlight) {
+                setAttrs(pill.rect, {
+                  fill: 'var(--surface-alt)',
+                  stroke: 'var(--tone-1)',
+                  'stroke-dasharray': 'none',
+                  opacity: '1'
+                });
+                pill.text.setAttribute('fill', 'var(--ink)');
+                pill.text.setAttribute('opacity', '1');
+                pill.sub.textContent = 'booking';
+                pill.sub.setAttribute('fill', 'var(--tone-1)');
+                pill.sub.setAttribute('opacity', '1');
+              } else {
+                setAttrs(pill.rect, {
+                  fill: 'var(--surface)',
+                  stroke: 'var(--border)',
+                  'stroke-dasharray': 'none',
+                  opacity: '1'
+                });
+                pill.text.setAttribute('fill', 'var(--ink)');
+                pill.text.setAttribute('opacity', '1');
+                pill.sub.textContent = 'open';
+                pill.sub.setAttribute('fill', 'var(--muted)');
+                pill.sub.setAttribute('opacity', '1');
+              }
+            }
+          });
+        }
+
+        const player = createStepPlayer({
+          figEl: fig,
+          ctrlEl: ctrl,
+          stepCount: STEPS.length,
+          stepDur: 2.3,
+          formatLabel: (s, total) => `Step ${s} of ${total}`,
+          render
+        });
+
+        function layout() {
+          setAttrs(svg, { viewBox: `0 0 ${W} ${H}` });
+          const { colW, colX, startX, totalColsW, bracketX, pillW, pillX } = geom();
+
+          setAttrs(baseLine, { x1: startX - 4, x2: startX + totalColsW + 4 });
+          colBgs.forEach((c, i) => {
+            const x = colX(i);
+            setAttrs(c.rect, { x: x.toFixed(1), width: colW.toFixed(1) });
+            setAttrs(c.label, { x: (x + colW / 2).toFixed(1) });
+          });
+
+          // Paused badge sits cleanly above Rep A's column (y=46), clear of limit label (y=86 while paused)
+          setAttrs(pauseBadge, { transform: `translate(${(colX(0) + colW / 2 + 8).toFixed(1)}, 46)` });
+
+          blocks.forEach((b) => {
+            const bw = colW - 10;
+            setAttrs(b.rect, { width: bw.toFixed(1) });
+            setAttrs(b.hatch, { width: bw.toFixed(1) });
+            setAttrs(b.label, { x: (bw / 2).toFixed(1) });
+          });
+
+          setAttrs(limitLine, { x1: startX - 4, x2: bracketX + 2 });
+          setAttrs(floorLine, { x1: startX - 4, x2: bracketX + 2 });
+          setAttrs(limitLabel, { x: (bracketX - 2).toFixed(1), 'text-anchor': 'end' });
+          const bx = bracketX;
+          setAttrs(bracketPath, {
+            d: `M ${(bx - 4).toFixed(1)} 0 H ${bx.toFixed(1)} V ${(UNIT * 3).toFixed(1)} H ${(bx - 4).toFixed(1)}`
+          });
+          setAttrs(bracketPlus, { x: (bx + 6).toFixed(1) });
+
+          stripPills.forEach((p, i) => {
+            const x = pillX(i);
+            setAttrs(p.rect, { x: x.toFixed(1), width: pillW.toFixed(1) });
+            setAttrs(p.text, { x: (x + pillW / 2).toFixed(1) });
+            setAttrs(p.sub, { x: (x + pillW / 2).toFixed(1) });
+            setAttrs(p.strike, { x1: (x + 6).toFixed(1), x2: (x + pillW - 6).toFixed(1) });
+          });
+
+          player.redraw();
+        }
+
+        observeResize(svg, (w) => { W = w; layout(); });
+      })();
+
+      // =========================================================================
+      // FIGURE 4: Book first, assign after - three steps
+      // =========================================================================
+      (() => {
+        const fig = document.getElementById('fig4');
+        const svg = document.getElementById('svg4');
+        const ctrl = document.getElementById('ctrl4');
+        const narrationEl = document.getElementById('fig4-narration');
+        const stepPills = Array.from(fig.querySelectorAll('.step-pill'));
+
+        // Illustrative Tuesday schedule (East Coast prospect):
+        // Behind values relative to fair share sum to zero: -2 + 1 + 1 + 0 = 0.
+        // R1 is 2 ahead of fair share, which is 3 more than R2 and R3 (1 behind), so R1 is hidden.
+        const SLOTS = ['9:00', '10:30', '12:00', '1:30', '3:00'];
+        const REPS = [
+          { id: 'Alice', coast: 'East', behind: -2, behindTxt: '2 ahead',  hidden: true,  free: [true,  false, true,  false, false] },
+          { id: 'Bob', coast: 'East', behind:  1, behindTxt: '1 behind', hidden: false, free: [false, true,  false, false, true ] },
+          { id: 'Charlie', coast: 'West', behind:  1, behindTxt: '1 behind', hidden: false, free: [false, false, false, true,  true ] },
+          { id: 'Dave', coast: 'West', behind:  0, behindTxt: 'even',     hidden: false, free: [false, false, true,  true,  false] }
+        ];
+        const SLOT_OPEN = SLOTS.map((_, sIdx) => REPS.some((r) => !r.hidden && r.free[sIdx]));
+
+        const H = 336;
+        const ROW_YS = [28, 88, 130, 172];
+        const ROW_HS = [54, 38, 38, 38];
+        const POOL_SEP_Y = 220;
+        const POOL_LABEL_Y = 238;
+        const POOL_BTN_Y = 250;
+        const POOL_BTN_H = 56;
+
+        function scoreEast(rep) {
+          const tz = rep.coast === 'East' ? 0.25 : 0;
+          return tz + 0.6 * rep.behind;
+        }
+
+        function evalSlot(sIdx) {
+          const cands = REPS.map((r, rIdx) => ({ r, rIdx, score: scoreEast(r) }))
+            .filter((c) => !c.r.hidden && c.r.free[sIdx])
+            .sort((a, b) => b.score - a.score || b.r.behind - a.r.behind);
+          const winner = cands[0] || null;
+          const tzDecided = cands.length >= 2 && cands[0].r.behind === cands[1].r.behind &&
+            cands[0].r.coast === 'East' && cands[1].r.coast !== 'East';
+          return { cands, winner, tzDecided };
+        }
+
+        function step3Narration(sIdx) {
+          const { cands, winner, tzDecided } = evalSlot(sIdx);
+          const lbl = SLOTS[sIdx];
+          if (!winner) return `${lbl} is hidden.`;
+          if (cands.length === 1) {
+            if (sIdx === 2) return `Step 3: At 12:00, Alice is hidden so Dave is the only one free → Dave.`;
+            return `Step 3: At ${lbl}, only ${winner.r.id} is free → ${winner.r.id}.`;
+          }
+          if (tzDecided) {
+            return `Step 3: At ${lbl}, Bob and Charlie are both 1 behind, but Bob is on the East Coast like the prospect → ${winner.r.id}.`;
+          }
+          const runner = cands[1].r;
+          return `Step 3: At ${lbl}, ${winner.r.id} (${winner.r.behindTxt}) beats ${runner.id} (${runner.behindTxt}) → ${winner.r.id}.`;
+        }
+
+        let W = 560;
+        let selectedSlot = 3; // Default 1:30 (Charlie 1 behind beats Dave even)
+
+        // Active column highlight band
+        const colHighlight = el('rect', { y: 4, height: 306, rx: 8, fill: 'var(--accent-soft)', opacity: 0 });
+        svg.appendChild(colHighlight);
+
+        // Top column time headers + left header
+        const leftHeader = el('text', { x: 4, y: 18, 'font-size': 12.5, 'font-weight': 600, class: 'muted' }, 'Rep');
+        svg.appendChild(leftHeader);
+        const colHeaders = SLOTS.map((lbl) => {
+          const txt = el('text', { y: 18, 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 600, class: 'mono muted' }, lbl);
+          svg.appendChild(txt);
+          return txt;
+        });
+
+        // Rep rows
+        const repRows = REPS.map((rep, rIdx) => {
+          const y = ROW_YS[rIdx];
+          const h = ROW_HS[rIdx];
+          const rowBg = el('rect', {
+            x: 1, y, height: h, rx: 7,
+            fill: rep.hidden ? 'var(--danger-soft)' : 'transparent',
+            stroke: rep.hidden ? 'var(--danger)' : 'none',
+            'stroke-dasharray': rep.hidden ? '4 3' : 'none',
+            'stroke-width': rep.hidden ? 1.2 : 0,
+            opacity: 0
+          });
+          svg.appendChild(rowBg);
+
+          const nameTxt = el('text', {
+            x: 6, y: y + 15, 'font-size': 13, 'font-weight': 700,
+            fill: rep.hidden ? 'var(--danger)' : 'var(--ink)'
+          }, rep.id);
+          const coastSpan = el('tspan', {
+            'font-weight': 450, 'font-size': 12,
+            fill: rep.hidden ? 'var(--danger)' : 'var(--muted)'
+          }, ` · ${rep.coast}`);
+          nameTxt.appendChild(coastSpan);
+          svg.appendChild(nameTxt);
+
+          const statusTxt = el('text', {
+            x: 6, y: y + 30, 'font-size': 12, 'font-weight': rep.hidden ? 600 : 500,
+            fill: rep.hidden ? 'var(--danger)' : 'var(--muted)'
+          }, rep.behindTxt);
+          svg.appendChild(statusTxt);
+
+          let reasonTxt = null;
+          if (rep.hidden) {
+            reasonTxt = el('text', {
+              x: 6, y: y + 47, 'font-size': 12, 'font-weight': 600, fill: 'var(--danger)', opacity: 0
+            }, 'hidden: 3 more than Bob and Charlie');
+            svg.appendChild(reasonTxt);
+          }
+
+          const cells = SLOTS.map((_, sIdx) => {
+            const g = el('g');
+            const free = rep.free[sIdx];
+            if (free) {
+              const pill = el('rect', {
+                y: y + 6, height: 24, rx: 12,
+                fill: rep.hidden ? 'var(--surface)' : 'var(--surface-alt)',
+                stroke: rep.hidden ? 'var(--danger)' : 'var(--border)',
+                'stroke-dasharray': rep.hidden ? '3 2' : 'none',
+                'stroke-width': 1.2
+              });
+              const txt = el('text', {
+                y: y + 22, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 600,
+                fill: rep.hidden ? 'var(--danger)' : 'var(--muted)'
+              }, rep.hidden ? '×' : 'Free');
+              g.appendChild(pill);
+              g.appendChild(txt);
+              svg.appendChild(g);
+              return { free: true, g, pill, txt };
+            } else {
+              const dash = el('line', {
+                y1: y + 18, y2: y + 18, stroke: 'var(--grid)', 'stroke-width': 2, 'stroke-linecap': 'round'
+              });
+              g.appendChild(dash);
+              svg.appendChild(g);
+              return { free: false, g, dash };
+            }
+          });
+          return { rep, rIdx, y, rowBg, nameTxt, statusTxt, reasonTxt, cells };
+        });
+
+        // Separator & "What the prospect sees" label
+        const poolSep = el('line', { x1: 0, y1: POOL_SEP_Y, y2: POOL_SEP_Y, stroke: 'var(--grid)', 'stroke-width': 1 });
+        const poolTitle = el('text', { x: 4, y: POOL_LABEL_Y, 'font-size': 13, 'font-weight': 700, fill: 'var(--ink)' }, 'What the prospect sees (Tue ET)');
+        const poolRowLabel = el('text', { x: 4, y: POOL_BTN_Y + 32, 'font-size': 12.5, 'font-weight': 550, class: 'muted' }, 'Shown');
+        svg.appendChild(poolSep);
+        svg.appendChild(poolTitle);
+        svg.appendChild(poolRowLabel);
+
+        // Combined open times interactive buttons
+        const poolBtns = SLOTS.map((lbl, sIdx) => {
+          const open = SLOT_OPEN[sIdx];
+          const g = el('g', open
+            ? { class: 'slot-btn', role: 'button', tabindex: 0, 'aria-label': `Pick ${lbl} open time` }
+            : { 'aria-disabled': 'true' }
+          );
+          const rect = el('rect', {
+            y: POOL_BTN_Y, height: POOL_BTN_H, rx: 8,
+            fill: open ? 'var(--surface)' : 'var(--danger-soft)',
+            stroke: open ? 'var(--border)' : 'var(--danger)',
+            'stroke-dasharray': open ? 'none' : '3 2',
+            'stroke-width': 1.3
+          });
+          const timeTxt = el('text', {
+            y: POOL_BTN_Y + 22, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 650, class: 'mono',
+            fill: open ? 'var(--ink)' : 'var(--danger)'
+          }, lbl);
+          const strike = el('line', {
+            y1: POOL_BTN_Y + 18, y2: POOL_BTN_Y + 18, stroke: 'var(--danger)', 'stroke-width': 1.8, 'stroke-linecap': 'round',
+            opacity: open ? 0 : 0.85
+          });
+          const subTxt = el('text', {
+            y: POOL_BTN_Y + 43, 'text-anchor': 'middle', 'font-size': 12, 'font-weight': 550,
+            fill: open ? 'var(--muted)' : 'var(--danger)'
+          }, open ? 'open' : 'hidden');
+          g.appendChild(rect);
+          g.appendChild(timeTxt);
+          g.appendChild(strike);
+          g.appendChild(subTxt);
+          svg.appendChild(g);
+
+          if (open) {
+            const pick = () => {
+              selectedSlot = sIdx;
+              if (isReduced()) {
+                player.jumpTo(3, false);
+              } else {
+                player.playFrom(1); // Plays Step 2 (cursor picks chosen slot) -> Step 3 (assigns winner)
+              }
+            };
+            g.addEventListener('click', pick);
+            g.addEventListener('keydown', (e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                pick();
+              }
+            });
+          }
+          return { lbl, sIdx, open, g, rect, timeTxt, strike, subTxt };
+        });
+
+        // Winner badge appearing cleanly inside the chosen prospect slot (never passes over another rep's pill)
+        const winBadge = el('g', { opacity: 0 });
+        const winBadgeRect = el('rect', { x: -20, y: -10, width: 40, height: 20, rx: 10, fill: 'var(--accent)' });
+        const winBadgeText = el('text', {
+          x: 0, y: 4, 'text-anchor': 'middle', 'font-size': 11.5, 'font-weight': 700, fill: 'var(--accent-ink)'
+        }, 'Charlie');
+        winBadge.appendChild(winBadgeRect);
+        winBadge.appendChild(winBadgeText);
+        svg.appendChild(winBadge);
+
+        // Click ripple & pointer cursor (starts off to the bottom-right side, never on 9:00)
+        const clickRipple = el('circle', { r: 6, fill: 'none', stroke: 'var(--accent)', 'stroke-width': 2, opacity: 0 });
+        const cursor = el('path', {
+          d: 'M 0 0 L 0 15 L 4 11.5 L 7 17 L 9.5 15.8 L 6.5 10.5 L 11.5 10.5 Z',
+          fill: 'var(--ink)', stroke: 'var(--surface)', 'stroke-width': 1.3, 'stroke-linejoin': 'round', opacity: 0
+        });
+        svg.appendChild(clickRipple);
+        svg.appendChild(cursor);
+
+        function geom() {
+          const labelW = W < 420 ? 80 : 112;
+          const rightPad = 2;
+          const gap = W < 420 ? 4 : 10;
+          const colW = (W - labelW - rightPad - gap * (SLOTS.length - 1)) / SLOTS.length;
+          const colX = (i) => labelW + i * (colW + gap);
+          const colCX = (i) => colX(i) + colW / 2;
+          return { labelW, colW, colX, colCX };
+        }
+
+        function setStepHighlight(activeStep1) {
+          stepPills.forEach((pill) => {
+            const n = parseInt(pill.dataset.step, 10);
+            pill.classList.toggle('is-active', n === activeStep1);
+            pill.classList.toggle('is-done', n < activeStep1);
+            pill.setAttribute('aria-pressed', String(n === activeStep1));
+          });
+        }
+
+        function render(stepIdx, localP, dispIdx) {
+          const { colW, colX, colCX } = geom();
+          const { cands, winner } = evalSlot(selectedSlot);
+          const candSet = new Set(cands.map((c) => c.rIdx));
+
+          setStepHighlight(dispIdx + 1);
+
+          // Narration strictly synced to dispIdx
+          if (dispIdx === 0) {
+            narrationEl.textContent = 'Step 1: Alice is hidden because she has 3 more leads than Bob and Charlie. Nobody else is free at 9:00, so 9:00 is hidden too. 12:00 stays open because Dave is free.';
+            narrationEl.className = 'fig-narration is-muted';
+          } else if (dispIdx === 1) {
+            narrationEl.textContent = `Step 2: Prospect picks ${SLOTS[selectedSlot]} from the open times.`;
+            narrationEl.className = 'fig-narration is-muted';
+          } else {
+            narrationEl.textContent = step3Narration(selectedSlot);
+            narrationEl.className = 'fig-narration';
+          }
+
+          // Step progress values (strictly sequential: Step 1 combine -> Step 2 cursor click -> Step 3 assign)
+          const hideP = stepIdx > 0 ? 1 : easeOutCubic(clamp(localP / 0.30, 0, 1));
+          const poolP = stepIdx > 0 ? 1 : easeOutCubic(clamp((localP - 0.22) / 0.34, 0, 1));
+
+          const moveP = stepIdx > 1 ? 1 : (stepIdx === 1 ? easeInOutCubic(clamp(localP / 0.40, 0, 1)) : 0);
+          const clicked = stepIdx > 1 || (stepIdx === 1 && localP >= 0.42);
+          const rippleP = stepIdx === 1 ? clamp((localP - 0.42) / 0.20, 0, 1) : 0;
+          const cursorOp = stepIdx === 1
+            ? (localP < 0.10 ? clamp(localP / 0.10, 0, 1) : (localP < 0.60 ? 1 : clamp((0.75 - localP) / 0.15, 0, 1)))
+            : 0;
+
+          const scoreP = stepIdx === 2 ? easeOutCubic(clamp(localP / 0.28, 0, 1)) : 0;
+          const assignP = stepIdx === 2 ? easeOutCubic(clamp((localP - 0.24) / 0.30, 0, 1)) : 0;
+
+          // Column highlight band (Step 3 only)
+          setAttrs(colHighlight, {
+            x: (colX(selectedSlot) - 2).toFixed(1),
+            width: (colW + 4).toFixed(1),
+            opacity: (scoreP * 0.65).toFixed(2)
+          });
+
+          // Rep rows & cells (identical pill words on desktop and phone!)
+          repRows.forEach((row) => {
+            const isCand = scoreP > 0.05 && candSet.has(row.rIdx);
+            const isWin = winner && row.rIdx === winner.rIdx && assignP > 0.15;
+            const rowDim = scoreP > 0.2 && !isCand && !row.rep.hidden;
+
+            if (row.rep.hidden) {
+              const dimOp = lerp(1, 0.72, hideP);
+              row.rowBg.setAttribute('opacity', (hideP * 0.85).toFixed(2));
+              row.nameTxt.setAttribute('opacity', dimOp.toFixed(2));
+              row.statusTxt.setAttribute('opacity', dimOp.toFixed(2));
+              if (row.reasonTxt) row.reasonTxt.setAttribute('opacity', hideP.toFixed(2));
+            } else {
+              row.rowBg.setAttribute('fill', isWin ? 'var(--accent-soft)' : 'transparent');
+              row.rowBg.setAttribute('opacity', isWin ? (assignP * 0.75).toFixed(2) : '0');
+              row.nameTxt.setAttribute('opacity', rowDim ? '0.38' : '1');
+              row.statusTxt.setAttribute('opacity', rowDim ? '0.38' : '1');
+              row.statusTxt.setAttribute('fill', isWin ? 'var(--accent)' : (isCand ? 'var(--ink)' : 'var(--muted)'));
+              row.statusTxt.setAttribute('font-weight', isCand ? '700' : '500');
+            }
+
+            row.cells.forEach((cell, sIdx) => {
+              if (!cell.free) return;
+              const isChosenCell = sIdx === selectedSlot && isCand;
+              if (row.rep.hidden) {
+                cell.g.setAttribute('opacity', lerp(0.9, 0.55, hideP).toFixed(2));
+                return;
+              }
+              if (isChosenCell) {
+                cell.g.setAttribute('opacity', '1');
+                setAttrs(cell.pill, {
+                  fill: isWin ? 'var(--accent-soft)' : 'var(--surface)',
+                  stroke: isWin ? 'var(--accent)' : 'var(--tone-1)',
+                  'stroke-width': isWin ? 1.8 : 1.4
+                });
+                cell.txt.textContent = isWin ? 'Wins' : 'Free';
+                cell.txt.setAttribute('fill', isWin ? 'var(--accent)' : 'var(--ink)');
+              } else {
+                cell.g.setAttribute('opacity', rowDim || (scoreP > 0.2 && sIdx !== selectedSlot) ? '0.32' : '1');
+                setAttrs(cell.pill, {
+                  fill: 'var(--surface-alt)',
+                  stroke: 'var(--border)',
+                  'stroke-width': 1.1
+                });
+                cell.txt.textContent = 'Free';
+                cell.txt.setAttribute('fill', 'var(--muted)');
+              }
+            });
+          });
+
+          // Prospect combined strip ("What the prospect sees") - smoothly glides into place during Step 1
+          poolBtns.forEach((btn, i) => {
+            if (!btn.open) {
+              btn.g.setAttribute('transform', 'translate(0, 0)');
+              btn.g.setAttribute('opacity', hideP.toFixed(2));
+              return;
+            }
+            const slideY = -12 * (1 - poolP);
+            btn.g.setAttribute('transform', `translate(0, ${slideY.toFixed(1)})`);
+            btn.g.setAttribute('opacity', poolP.toFixed(2));
+            const isPicked = i === selectedSlot && clicked;
+            setAttrs(btn.rect, {
+              fill: isPicked ? 'var(--accent-soft)' : 'var(--surface)',
+              stroke: isPicked ? 'var(--accent)' : (poolP > 0.5 ? 'var(--tone-2)' : 'var(--border)'),
+              'stroke-width': isPicked ? 1.8 : 1.2
+            });
+            btn.timeTxt.setAttribute('fill', isPicked ? 'var(--accent)' : 'var(--ink)');
+            btn.subTxt.setAttribute('opacity', isPicked && assignP > 0.2 ? (1 - assignP).toFixed(2) : '1');
+          });
+
+          // Winner badge settles cleanly inside the chosen slot (no overlap over R4 or any other rep)
+          if (winner && assignP > 0.01) {
+            const cx = colCX(selectedSlot);
+            const endY = POOL_BTN_Y + 41;
+            const curY = endY + 7 * (1 - assignP);
+            winBadgeText.textContent = winner.r.id;
+            let tw = 44;
+            try { tw = winBadgeText.getComputedTextLength(); } catch (e) {}
+            const bw = Math.min(tw + 14, colW - 2);
+            setAttrs(winBadgeRect, { x: (-bw / 2).toFixed(1), width: bw.toFixed(1) });
+            setAttrs(winBadge, {
+              transform: `translate(${cx.toFixed(1)}, ${curY.toFixed(1)})`,
+              opacity: assignP.toFixed(2)
+            });
+          } else {
+            winBadge.setAttribute('opacity', '0');
+          }
+
+          // Pointer cursor enters from bottom-right off to the side, reaches selected slot in Step 2, clicks, then fades before Step 3
+          const startX = W - 16;
+          const startY = POOL_BTN_Y + POOL_BTN_H + 14;
+          const targetX = colCX(selectedSlot) + 4;
+          const targetY = POOL_BTN_Y + 28;
+          const curX = lerp(startX, targetX, moveP);
+          const curY = lerp(startY, targetY, moveP);
+          setAttrs(cursor, {
+            transform: `translate(${curX.toFixed(1)}, ${curY.toFixed(1)})`,
+            opacity: cursorOp.toFixed(2)
+          });
+
+          if (rippleP > 0 && rippleP < 1) {
+            setAttrs(clickRipple, {
+              cx: colCX(selectedSlot).toFixed(1),
+              cy: (POOL_BTN_Y + 28).toFixed(1),
+              r: (6 + rippleP * 16).toFixed(1),
+              opacity: ((1 - rippleP) * 0.8).toFixed(2)
+            });
+          } else {
+            clickRipple.setAttribute('opacity', '0');
+          }
+        }
+
+        const player = createStepPlayer({
+          figEl: fig,
+          ctrlEl: ctrl,
+          stepCount: 3,
+          stepDur: 2.4,
+          formatLabel: (s, total) => `Step ${s} of ${total}`,
+          render
+        });
+
+        stepPills.forEach((pill) => {
+          pill.addEventListener('click', () => {
+            const n = parseInt(pill.dataset.step, 10);
+            player.jumpTo(n, true);
+          });
+        });
+
+        function layout() {
+          setAttrs(svg, { viewBox: `0 0 ${W} ${H}` });
+          const { colW, colX, colCX } = geom();
+
+          setAttrs(poolSep, { x2: W });
+          colHeaders.forEach((txt, i) => setAttrs(txt, { x: colCX(i).toFixed(1) }));
+
+          const pillW = Math.min(colW - 2, 74);
+          repRows.forEach((row) => {
+            setAttrs(row.rowBg, { width: (W - 2).toFixed(1) });
+            row.cells.forEach((cell, sIdx) => {
+              const cx = colCX(sIdx);
+              if (cell.free) {
+                setAttrs(cell.pill, { x: (cx - pillW / 2).toFixed(1), width: pillW.toFixed(1) });
+                setAttrs(cell.txt, { x: cx.toFixed(1) });
+              } else {
+                setAttrs(cell.dash, { x1: (cx - 6).toFixed(1), x2: (cx + 6).toFixed(1) });
+              }
+            });
+          });
+
+          poolBtns.forEach((btn, i) => {
+            const x = colX(i);
+            const cx = colCX(i);
+            setAttrs(btn.rect, { x: x.toFixed(1), width: colW.toFixed(1) });
+            setAttrs(btn.timeTxt, { x: cx.toFixed(1) });
+            setAttrs(btn.subTxt, { x: cx.toFixed(1) });
+            setAttrs(btn.strike, { x1: (x + 6).toFixed(1), x2: (x + colW - 6).toFixed(1) });
+          });
+
+          player.redraw();
+        }
+
+        observeResize(svg, (w) => { W = w; layout(); });
+      })();
+
+      // =========================================================================
+      // FIGURE 5: Synthetic simulation results (still horizontal bar chart)
+      // =========================================================================
+      (() => {
+        const fig = document.getElementById('fig5');
+        const svg = document.getElementById('svg5');
+
+        // Simulation means from research/sim/results/pooled_experiment.md
+        // (busy world, 10rep_1E9W_eastheavy: 20 runs x 4 business weeks, 10 busy reps, 75% East leads).
+        // Same five rules in both groups so the two prospect behaviours compare like for like.
+        // Identical wording on desktop and phone!
+        const GROUPS = [
+          {
+            title: 'When prospects take the first open time',
+            rows: [
+              { name: "Round robin, rep's calendar",  pct: 68.5, gap: 1.0,  kind: 'base' },
+              { name: "Points, rep's calendar",       pct: 83.3, gap: 4.4,  kind: 'base' },
+              { name: "Soonest free, rep's calendar", pct: 90.9, gap: 20.1, kind: 'warn' },
+              { name: 'Shared calendar, Cal.com',     pct: 91.0, gap: 25.0, kind: 'warn' },
+              { name: 'Shared calendar + pause',      pct: 84.6, gap: 6.2,  kind: 'ours' }
+            ]
+          },
+          {
+            title: 'When prospects pick one of the first 8 times shown',
+            rows: [
+              { name: "Round robin, rep's calendar",  pct: 19.8, gap: 1.0,  kind: 'base' },
+              { name: "Points, rep's calendar",       pct: 25.4, gap: 5.0,  kind: 'base' },
+              { name: "Soonest free, rep's calendar", pct: 33.8, gap: 24.3, kind: 'warn' },
+              { name: 'Shared calendar, Cal.com',     pct: 62.3, gap: 20.2, kind: 'warn' },
+              { name: 'Shared calendar + pause',      pct: 57.2, gap: 6.8,  kind: 'ours' }
+            ]
+          }
+        ];
+
+        const MAX_PCT = 100;
+        const MAX_GAP = 26;
+        let W = 560;
+
+        function buildScene() {
+          const stacked = W < 560;
+          while (svg.lastChild && svg.lastChild.tagName !== 'title' && svg.lastChild.tagName !== 'desc') {
+            svg.removeChild(svg.lastChild);
+          }
+
+          const defs = el('defs');
+          const warnPat = el('pattern', {
+            id: 'gapWarnPat', width: 6, height: 6, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)'
+          });
+          warnPat.appendChild(el('rect', { width: 6, height: 6, fill: 'var(--danger)' }));
+          warnPat.appendChild(el('line', { x1: 0, y1: 0, x2: 0, y2: 6, stroke: 'var(--surface)', 'stroke-width': 1.8, opacity: 0.45 }));
+          defs.appendChild(warnPat);
+          svg.appendChild(defs);
+
+          if (!stacked) {
+            // Side-by-side layout (desktop >= 560px)
+            const labelW = 248;
+            const panelGap = 16;
+            const panelW = (W - labelW - panelGap) / 2;
+            const p1X = labelW;
+            const p2X = labelW + panelW + panelGap;
+            const valW = 46;
+            const p1BarW = panelW - valW;
+            const p2BarW = panelW - valW;
+
+            svg.appendChild(el('text', { x: p1X, y: 14, 'font-size': 13, 'font-weight': 700, fill: 'var(--ink)' }, 'Booked within a day'));
+            svg.appendChild(el('text', { x: p1X, y: 30, 'font-size': 12, class: 'muted' }, 'higher is better'));
+            svg.appendChild(el('text', { x: p2X, y: 14, 'font-size': 13, 'font-weight': 700, fill: 'var(--ink)' }, 'Most uneven it got'));
+            svg.appendChild(el('text', { x: p2X, y: 30, 'font-size': 12, class: 'muted' }, 'leads apart, lower is better'));
+
+            const rowsTopY = 44;
+            let y = rowsTopY;
+            const gapBlocks = [];
+
+            GROUPS.forEach((grp, gIdx) => {
+              if (gIdx > 0) y += 10;
+              svg.appendChild(el('rect', { x: 0, y, width: W, height: 24, rx: 5, fill: 'var(--surface-alt)' }));
+              svg.appendChild(el('text', { x: 8, y: y + 16.5, 'font-size': 12.5, 'font-weight': 650, fill: 'var(--muted)' }, grp.title));
+              y += 30;
+              const blockTop = y - 2;
+
+              grp.rows.forEach((row) => {
+                const isOurs = row.kind === 'ours';
+                const isWarn = row.kind === 'warn';
+                if (isOurs) {
+                  svg.appendChild(el('rect', {
+                    x: 1, y: y - 2, width: W - 2, height: 30, rx: 6,
+                    fill: 'var(--accent-soft)', stroke: 'var(--accent)', 'stroke-width': 1
+                  }));
+                }
+
+                svg.appendChild(el('text', {
+                  x: 8, y: y + 17.5, 'font-size': 13,
+                  'font-weight': isOurs ? 700 : 500,
+                  fill: isOurs ? 'var(--accent)' : 'var(--ink)'
+                }, (isOurs ? '★ ' : '') + row.name));
+
+                // Panel 1: Booked within a day
+                svg.appendChild(el('rect', { x: p1X, y: y + 4, width: p1BarW, height: 18, rx: 4, fill: 'var(--surface-alt)' }));
+                svg.appendChild(el('rect', {
+                  x: p1X, y: y + 4, width: ((row.pct / MAX_PCT) * p1BarW).toFixed(1), height: 18, rx: 4,
+                  fill: isOurs ? 'var(--accent)' : 'var(--tone-2)'
+                }));
+                svg.appendChild(el('text', {
+                  x: p1X + panelW - 4, y: y + 17.5, 'text-anchor': 'end', 'font-size': 13,
+                  'font-weight': isOurs ? 700 : 600, class: 'mono',
+                  fill: isOurs ? 'var(--accent)' : 'var(--ink)'
+                }, `${row.pct.toFixed(1)}%`));
+
+                // Panel 2: Most uneven it got (leads)
+                svg.appendChild(el('rect', { x: p2X, y: y + 4, width: p2BarW, height: 18, rx: 4, fill: 'var(--surface-alt)' }));
+                svg.appendChild(el('rect', {
+                  x: p2X, y: y + 4, width: ((row.gap / MAX_GAP) * p2BarW).toFixed(1), height: 18, rx: 4,
+                  fill: isWarn ? 'url(#gapWarnPat)' : (isOurs ? 'var(--accent)' : 'var(--tone-2)')
+                }));
+                svg.appendChild(el('text', {
+                  x: p2X + panelW - 4, y: y + 17.5, 'text-anchor': 'end', 'font-size': 13,
+                  'font-weight': isOurs || isWarn ? 700 : 600, class: 'mono',
+                  fill: isWarn ? 'var(--danger)' : (isOurs ? 'var(--accent)' : 'var(--ink)')
+                }, row.gap.toFixed(1)));
+
+                y += 34;
+              });
+              gapBlocks.push({ top: blockTop, bottom: y - 4 });
+            });
+
+            // Thin "3" reference line across the gap panel rows (breaks cleanly around group banners)
+            const axisY = y + 12;
+            const ref3X = p2X + (3 / MAX_GAP) * p2BarW;
+            gapBlocks.forEach((blk) => {
+              svg.appendChild(el('line', {
+                x1: ref3X.toFixed(1), x2: ref3X.toFixed(1), y1: blk.top, y2: blk.bottom,
+                stroke: 'var(--muted)', 'stroke-width': 1, 'stroke-dasharray': '3 3', opacity: 0.75
+              }));
+            });
+
+            svg.appendChild(el('text', { x: p1X, y: axisY, 'font-size': 11.5, class: 'mono muted' }, '0%'));
+            svg.appendChild(el('text', { x: (p1X + p1BarW / 2).toFixed(1), y: axisY, 'text-anchor': 'middle', 'font-size': 11.5, class: 'mono muted' }, '50%'));
+            svg.appendChild(el('text', { x: (p1X + p1BarW).toFixed(1), y: axisY, 'text-anchor': 'end', 'font-size': 11.5, class: 'mono muted' }, '100%'));
+
+            svg.appendChild(el('text', { x: p2X, y: axisY, 'font-size': 11.5, class: 'mono muted' }, '0'));
+            svg.appendChild(el('text', { x: ref3X.toFixed(1), y: axisY, 'text-anchor': 'middle', 'font-size': 11.5, 'font-weight': 650, class: 'mono muted' }, '3'));
+            svg.appendChild(el('text', { x: (p2X + p2BarW).toFixed(1), y: axisY, 'text-anchor': 'end', 'font-size': 11.5, class: 'mono muted' }, String(MAX_GAP)));
+
+            setAttrs(svg, { viewBox: `0 0 ${W} ${axisY + 6}` });
+          } else {
+            // Stacked 2-line row layout (phone < 560px): exact same words as desktop, zero truncation
+            const barX = 8;
+            const barW = W - 16;
+            let y = 14;
+
+            const panels = [
+              { title: 'Booked within a day', sub: 'higher is better', metric: 'pct' },
+              { title: 'Most uneven it got', sub: 'leads apart, lower is better', metric: 'gap' }
+            ];
+
+            panels.forEach((panel, pIdx) => {
+              if (pIdx > 0) y += 20;
+              svg.appendChild(el('text', { x: 2, y, 'font-size': 13.5, 'font-weight': 700, fill: 'var(--ink)' }, panel.title));
+              svg.appendChild(el('text', { x: 2, y: y + 15, 'font-size': 12, class: 'muted' }, panel.sub));
+              y += 24;
+              const panelRowsTopY = y;
+
+              const gapBarYs = [];
+              GROUPS.forEach((grp, gIdx) => {
+                if (gIdx > 0) y += 8;
+                svg.appendChild(el('rect', { x: 0, y, width: W, height: 22, rx: 4, fill: 'var(--surface-alt)' }));
+                svg.appendChild(el('text', { x: 6, y: y + 15, 'font-size': 12, 'font-weight': 650, fill: 'var(--muted)' }, grp.title));
+                y += 27;
+
+                grp.rows.forEach((row) => {
+                  const isOurs = row.kind === 'ours';
+                  const isWarn = row.kind === 'warn';
+                  if (isOurs) {
+                    svg.appendChild(el('rect', {
+                      x: 1, y: y - 2, width: W - 2, height: 42, rx: 6,
+                      fill: 'var(--accent-soft)', stroke: 'var(--accent)', 'stroke-width': 1
+                    }));
+                  }
+
+                  svg.appendChild(el('text', {
+                    x: barX, y: y + 13, 'font-size': 12.5,
+                    'font-weight': isOurs ? 700 : 500,
+                    fill: isOurs ? 'var(--accent)' : 'var(--ink)'
+                  }, (isOurs ? '★ ' : '') + row.name));
+
+                  const valStr = panel.metric === 'pct' ? `${row.pct.toFixed(1)}%` : row.gap.toFixed(1);
+                  svg.appendChild(el('text', {
+                    x: W - 8, y: y + 13, 'text-anchor': 'end', 'font-size': 12.5,
+                    'font-weight': isOurs || (panel.metric === 'gap' && isWarn) ? 700 : 600,
+                    class: 'mono',
+                    fill: panel.metric === 'gap' && isWarn ? 'var(--danger)' : (isOurs ? 'var(--accent)' : 'var(--ink)')
+                  }, valStr));
+
+                  svg.appendChild(el('rect', { x: barX, y: y + 20, width: barW, height: 14, rx: 4, fill: 'var(--surface-alt)' }));
+                  const fill = panel.metric === 'gap'
+                    ? (isWarn ? 'url(#gapWarnPat)' : (isOurs ? 'var(--accent)' : 'var(--tone-2)'))
+                    : (isOurs ? 'var(--accent)' : 'var(--tone-2)');
+                  const frac = panel.metric === 'pct' ? row.pct / MAX_PCT : row.gap / MAX_GAP;
+                  svg.appendChild(el('rect', {
+                    x: barX, y: y + 20, width: (frac * barW).toFixed(1), height: 14, rx: 4, fill
+                  }));
+                  if (panel.metric === 'gap') gapBarYs.push(y + 18);
+
+                  y += 46;
+                });
+              });
+
+              const axisY = y + 10;
+              if (panel.metric === 'pct') {
+                svg.appendChild(el('text', { x: barX, y: axisY, 'font-size': 11.5, class: 'mono muted' }, '0%'));
+                svg.appendChild(el('text', { x: (barX + barW / 2).toFixed(1), y: axisY, 'text-anchor': 'middle', 'font-size': 11.5, class: 'mono muted' }, '50%'));
+                svg.appendChild(el('text', { x: (barX + barW).toFixed(1), y: axisY, 'text-anchor': 'end', 'font-size': 11.5, class: 'mono muted' }, '100%'));
+              } else {
+                const ref3X = barX + (3 / MAX_GAP) * barW;
+                // Mark the "3" reference across each bar track only (never crossing text!)
+                gapBarYs.forEach((by) => {
+                  svg.appendChild(el('line', {
+                    x1: ref3X.toFixed(1), x2: ref3X.toFixed(1), y1: by, y2: by + 18,
+                    stroke: 'var(--ink)', 'stroke-width': 1.2, 'stroke-dasharray': '2 2', opacity: 0.55
+                  }));
+                });
+                svg.appendChild(el('text', { x: barX, y: axisY, 'font-size': 11.5, class: 'mono muted' }, '0'));
+                svg.appendChild(el('text', { x: ref3X.toFixed(1), y: axisY, 'text-anchor': 'middle', 'font-size': 11.5, 'font-weight': 650, class: 'mono muted' }, '3'));
+                svg.appendChild(el('text', { x: (barX + barW / 2).toFixed(1), y: axisY, 'text-anchor': 'middle', 'font-size': 11.5, class: 'mono muted' }, String(MAX_GAP / 2)));
+                svg.appendChild(el('text', { x: (barX + barW).toFixed(1), y: axisY, 'text-anchor': 'end', 'font-size': 11.5, class: 'mono muted' }, String(MAX_GAP)));
+              }
+              y = axisY + 8;
+            });
+
+            setAttrs(svg, { viewBox: `0 0 ${W} ${y}` });
+          }
+        }
+
+        // Single quick simultaneous fade-in on first view (instant under prefers-reduced-motion)
+        if (isReduced() || !('IntersectionObserver' in window)) {
+          svg.classList.add('is-visible');
+        } else {
+          const io = new IntersectionObserver((entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                svg.classList.add('is-visible');
+                io.disconnect();
+                break;
+              }
+            }
+          }, { threshold: 0.1 });
+          io.observe(fig);
+        }
+
+        observeResize(svg, (w) => {
+          W = w;
+          buildScene();
+        });
+      })();
+
+      // =========================================================================
+      // TEAM COVERAGE CALCULATOR (Interactive inputs: reps per coast + lead mix)
+      // =========================================================================
+      (() => {
+        const eastEl = document.getElementById('calcEast');
+        const westEl = document.getElementById('calcWest');
+        const demandEl = document.getElementById('calcDemand');
+        const demandValEl = document.getElementById('calcDemandVal');
+        const rrOut = document.getElementById('calcRrOut');
+        const rrBar = document.getElementById('calcRrBar');
+        const floorOut = document.getElementById('calcFloorOut');
+        const floorBar = document.getElementById('calcFloorBar');
+        const verdictEl = document.getElementById('calcVerdict');
+        const presetBtns = Array.from(document.querySelectorAll('.calc-preset'));
+        if (!eastEl || !westEl || !demandEl) return;
+
+        function clampInt(val, lo, hi) {
+          const n = parseInt(val, 10);
+          if (Number.isNaN(n)) return lo;
+          return Math.max(lo, Math.min(hi, n));
+        }
+
+        function syncPresets(e, w, pe) {
+          presetBtns.forEach((btn) => {
+            const match =
+              parseInt(btn.dataset.e, 10) === e &&
+              parseInt(btn.dataset.w, 10) === w &&
+              parseInt(btn.dataset.pe, 10) === pe;
+            btn.setAttribute('aria-pressed', String(match));
+          });
+        }
+
+        function updateCalc() {
+          const e = clampInt(eastEl.value, 0, 50);
+          const w = clampInt(westEl.value, 0, 50);
+          const pePct = clampInt(demandEl.value, 0, 100);
+          demandValEl.textContent = pePct + '%';
+          syncPresets(e, w, pePct);
+
+          const total = e + w;
+          if (total === 0) {
+            rrOut.textContent = '0%';
+            rrBar.style.width = '0%';
+            floorOut.textContent = '0%';
+            floorBar.style.width = '0%';
+            verdictEl.textContent = 'Add at least one rep on either coast to see what round robin does to your team.';
+            return;
+          }
+
+          const pe = pePct / 100;
+          const pw = 1 - pe;
+          const repE = e / total;
+          const repW = w / total;
+
+          // Under strict round robin (coast-blind), cross-coast probability is pE*repW + pW*repE
+          const rrCross = (pe * repW + pw * repE) * 100;
+          // Under equal-share fair routing, minimum unavoidable cross-coast share is |pE - repE|
+          const floorCross = Math.abs(pe - repE) * 100;
+          const rrPct = Math.round(rrCross);
+          const floorPct = Math.round(floorCross);
+          const savedPct = Math.max(0, rrPct - floorPct);
+
+          rrOut.textContent = rrPct + '%';
+          rrBar.style.width = rrPct + '%';
+          floorOut.textContent = floorPct + '%';
+          floorBar.style.width = floorPct + '%';
+
+          const underCoast = pe > repE ? 'East Coast' : 'West Coast';
+          const add2Floor = Math.round(Math.abs(pe - ((pe > repE ? Math.min(e + 2, total) : Math.max(e - 2, 0)) / total)) * 100);
+
+          if (floorPct >= 35) {
+            verdictEl.textContent =
+              'You have both a staffing problem and a routing problem. Round robin sends about ' + rrPct +
+              '% of your leads to the other coast. Even with fair routing, ' + floorPct +
+              "% would still cross coasts, because you just don't have enough reps on the " + underCoast + '. Switching to points would cut wait times right away, and moving 2 of your reps to the ' +
+              underCoast + ' would bring that ' + floorPct + '% down to ' + add2Floor + '%.';
+          } else if (savedPct >= 15) {
+            verdictEl.textContent =
+              'This is mostly a routing problem. You already have reps on both coasts, but round robin still sends about ' +
+              rrPct + '% of your leads to the other coast for no reason. Points could bring that down to around ' +
+              floorPct + '% without hiring anyone.';
+          } else if (floorPct >= 15) {
+            verdictEl.textContent =
+              "You're a bit short on one coast. Round robin sends about " + rrPct +
+              '% of your leads to the other coast, and fair routing could bring that down to ' + floorPct +
+              '%. If you moved 2 of your reps to the ' + underCoast + ', it would go down to ' + add2Floor + '%.';
+          } else {
+            verdictEl.textContent =
+              'Your team is a pretty good match for where your leads come from (the lowest you could get is ' +
+              floorPct + '%). Round robin still sends about ' + rrPct +
+              '% of your leads to the other coast, and points could bring that down while keeping wait times short and the leads even.';
+          }
+        }
+
+        presetBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            eastEl.value = btn.dataset.e;
+            westEl.value = btn.dataset.w;
+            demandEl.value = btn.dataset.pe;
+            updateCalc();
+          });
+        });
+
+        eastEl.addEventListener('input', updateCalc);
+        westEl.addEventListener('input', updateCalc);
+        demandEl.addEventListener('input', updateCalc);
+        updateCalc();
+      })();
+    })();
+  </script>
+</body>
+</html>

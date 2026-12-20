@@ -1,6 +1,6 @@
 Sitemap: https://agustinustheo.github.io/sitemap.xml
 
-# The lead balancing post is shared by link only. AI crawlers may not read it.
+# The lead balancing posts are shared by link only. AI crawlers may not read it.
 User-agent: GPTBot
 User-agent: ChatGPT-User
 User-agent: OAI-SearchBot
@@ -13,3 +13,4 @@ User-agent: Bytespider
 User-agent: Applebot-Extended
 User-agent: Meta-ExternalAgent
 Disallow: /lead-balancing/
+Disallow: /lead-balancing-short/
