@@ -6,10 +6,6 @@ collection: article
 author_profile: true
 ---
 
-## New on this site
-
-- [Lead Balancing: Why Your West Coast Team Is Losing East Coast Leads](/lead-balancing/) (December 2026)
-
 ## Recent writing on Medium
 
 - [Unlocking Data Insights: Building a Dashboard with Deno and Jupyter Notebooks](https://javascript.plainenglish.io/unlocking-data-insights-building-a-dashboard-with-deno-and-jupyter-notebooks-351c410ad288) — April 2024

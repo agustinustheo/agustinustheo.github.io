@@ -8,13 +8,6 @@ layout: none
     <description>{{ site.description | xml_escape }}</description>
     <link>{{ site.url }}</link>
     <atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml" />
-      <item>
-        <title>Lead Balancing: Why Your West Coast Team Is Losing East Coast Leads</title>
-        <description>Most sales teams never notice a wait-time gap between coasts until they look. Here is how round robin creates it, how to check your own team, and how a simple scoring rule fixes it.</description>
-        <pubDate>Thu, 10 Dec 2026 09:00:00 +0700</pubDate>
-        <link>https://agustinustheodorus.com/lead-balancing/</link>
-        <guid isPermaLink="true">https://agustinustheodorus.com/lead-balancing/</guid>
-      </item>
     {% for post in site.posts limit:20 %}
       <item>
         <title>{{ post.title | xml_escape }}</title>
