@@ -8,7 +8,7 @@ author_profile: true
 
 ## New on this site
 
-- [Lead Balancing: Book More Sales Calls Within a Day Without Starving Reps](/lead-balancing/) (December 2026)
+- [Lead Balancing: Why Your West Coast Team Is Losing East Coast Leads](/lead-balancing/) (December 2026)
 
 ## Recent writing on Medium
 
