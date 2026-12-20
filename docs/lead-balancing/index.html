@@ -869,7 +869,7 @@
     <article>
       <header class="post-head">
         <h1>Sales Leaders, Your West Coast Team Is Losing East Coast Leads And You Don't Even Know</h1>
-        <p class="subtitle">Here's a simulation of how long East Coast buyers wait for a call, and the studies say slower responses convert worse. But most teams never check.</p>
+        <p class="subtitle">Here's a simulation of how long East Coast buyers wait for a call, and the studies say slower responses are less likely to reach a decision maker. But most teams never check.</p>
         <p class="byline">By Theo</p>
       </header>
 
@@ -909,16 +909,16 @@
       <p>Have you ever heard of the term "speed-to-lead"? I think there's proof of why this term exists. In sales, speed has been studied for over 15 years and if anything most studies show that the faster you are to respond to a lead or a buyer, the more it makes a difference.&nbsp;</p>
 
 
-      <p>I want to show you two studies, one from Harvard Business Review and one from MIT and InsideSales, and the results were, for me, very interesting.</p>
+      <p>I want to show you two studies, one from Harvard Business Review (HBR) and one from MIT and InsideSales, and the results were, for me, very interesting.</p>
 
-      <p>Maybe you've read this one before because this study is 15 years old.&nbsp;<a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads"><em>The Short Life of Online Sales Leads</em></a> (Harvard Business Review, 2011). In this study the researchers looked at how fast 2,241 American companies responded to buyers or leads online. The study was quite thorough because they also analyzed more than a million leads from 42 companies.&nbsp;</p>
-      <p>Here's the TL;DR: A company that responds to a lead within 1 hour was 7<b>x more likely</b> to end up talking to a decision maker compared to a company that answered more than an hour later. But here's the part I mentioned earlier.</p>
+      <p>15 years ago the HBR published a study,&nbsp;<a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads"><em>The Short Life of Online Sales Leads</em></a> (Harvard Business Review, 2011). In this study the researchers looked at how fast 2,241 American companies responded to buyers or leads online. The study was quite thorough because they also analyzed more than a million leads from 42 companies.&nbsp;</p>
+      <p>Here's the TL;DR: A company that responds to a lead within 1 hour was <b>7x more likely</b> to end up talking to a decision maker compared to a company that answered more than an hour later. But here's the part I mentioned earlier.</p>
       <p>A company that responded within an hour is <b>60x more likely</b> to be able to talk to a decision maker than a company that waited 24 hours or more to respond. That might sound nuts to you but that's not even the most interesting statistic in the studies.&nbsp;</p>
       <p>The&nbsp;<a href="https://www.mortech.com/hs-fs/hub/25649/file-13535879-pdf/docs/mit_study.pdf"><em>Lead Response Management</em></a> study by MIT and InsideSales has quite a similar result. The study found that responding to a lead within 5 minutes instead of 30 minutes <b>raised contact odds 100x and qualification odds 21x</b>.</p>
       <p>I think it's established, based on the studies above, that being fast can give you an advantage. But I don't want to mislead you because there are also very important caveats here.</p>
       <p>Most of the speed-to-lead benchmarks with the biggest numbers are based on online leads from a mix of B2C and B2B companies, not enterprise sales specifically. For your case if, let's say, you're selling enterprise software, it might not bring as significant benefits as portrayed in the studies.</p>
       <p>But it's still important to respond faster because if you can respond to a lead within a couple of hours after it comes in, they are most likely still evaluating what products they're going to use (probably they're in the middle of evaluating your competitors as well).</p>
-      <p>With a booking link, the meeting is the first real conversation, so the wait for the meeting is basically your response time. If the call only happens a day or two later, their curiosity might be gone by then. That's probably one of the first ways your sales team can shoot themselves in the foot.</p>
+      <p>With a booking link, the meeting is the first real conversation, so I think the wait for the meeting is basically your response time. If the call only happens a day or two later, their curiosity might be gone by then. That's probably one of the first ways your sales team can shoot themselves in the foot.</p>
 
 
       <h2>How can you make your sales teams meet more buyers within 24 hours?</h2>
@@ -927,8 +927,8 @@
       <p>To simulate what I'm talking about, I made a small synthetic simulation based on a simpler version of the scenario (two reps called Alice and Bob, and six leads) and I'm going to give a couple of different algorithms here:</p>
       <ol>
         <li><b>The round robin</b>, or as I like to call it, the "everyone just takes turns" algorithm.</li>
-        <li><b>The soonest free</b>: you have a person on your team who's already available. It doesn't matter where they are or who they are. They're going to take the call.</li>
-        <li><b>A points-based algorithm</b>: an algorithm that is weighing the reps that are available and the reps who have not received a call in a balanced fashion.</li>
+        <li><b>The soonest free</b>: you have a person on your team who's free the soonest. It doesn't matter where they are or who they are. They're going to take the call.</li>
+        <li><b>A points-based algorithm</b>: an algorithm that is weighing how soon a rep is available against how long it's been since they got a call.</li>
       </ol>
 
 
@@ -961,7 +961,7 @@
         <p class="fig-narration" id="fig1-narration" aria-live="polite"></p>
         <svg id="svg1" role="img" aria-labelledby="svg1-title svg1-desc">
           <title id="svg1-title">Six leads handed to Alice and Bob under Take turns, Soonest free, and Points (mine)</title>
-          <desc id="svg1-desc">Two lanes for Alice and Bob showing the same six leads. Take turns splits 3–3 with a 13.0h average wait and 28h and 32h waits. Soonest free averages 2.5h but gives all six leads to Alice (6–0). Points (mine) splits 3–3 at a 5.0h average wait and stays within a gap of 2.</desc>
+          <desc id="svg1-desc">Two lanes for Alice (East) and Bob (West) showing the same six leads. Each lead shows when it comes in and when each rep is next free, in East Coast time. Take turns splits 3–3 with a 13.0h average wait and 28h and 32h waits. Soonest free averages 2.5h but gives all six leads to Alice (6–0). Points (mine) splits 3–3 at a 5.0h average wait and stays within a gap of 2.</desc>
         </svg>
         <div class="f1-score" id="fig1-score" aria-live="polite"></div>
         <figcaption>Six made-up leads. With round robin the prospects wait longer, with soonest free Bob gets nothing, and with points it stays pretty fast and even.</figcaption>
@@ -978,7 +978,7 @@
         <p class="fig-sub">Put in your own team or click one of the examples below. The numbers are rough and assume every rep gets an equal share.</p>
         <div class="calc-presets" role="group" aria-label="Team presets">
           <button type="button" class="calc-preset" data-e="1" data-w="9" data-pe="75" aria-pressed="true">Typical SF startup (1E / 9W, 75% East)</button>
-          <button type="button" class="calc-preset" data-e="3" data-w="7" data-pe="75" aria-pressed="false">Add 2 East reps (3E / 7W, 75% East)</button>
+          <button type="button" class="calc-preset" data-e="3" data-w="7" data-pe="75" aria-pressed="false">Move 2 reps East (3E / 7W, 75% East)</button>
           <button type="button" class="calc-preset" data-e="5" data-w="5" data-pe="75" aria-pressed="false">Balanced team (5E / 5W, 75% East)</button>
         </div>
         <div class="calc-grid">
@@ -1028,7 +1028,7 @@
         <li><strong>Behind</strong>: how many leads they are behind their fair share</li>
       </ol>
       <p>The idea behind the scores is this: we want to be as fair as possible without making the lead wait too long. The sales reps that are behind in terms of lead distribution would score more to get a potential lead.</p>
-      <p>If another sales rep is available much sooner (roughly a day sooner for each lead the other rep is behind), then in order for the lead to not wait too long, the faster rep would still win.&nbsp;</p>
+      <p>If another sales rep is available much sooner (roughly a day sooner when the other rep is only 1 lead behind), then in order for the lead to not wait too long, the faster rep would still win.&nbsp;</p>
 
 
 
@@ -1119,7 +1119,7 @@
 
       <blockquote>"Okay, but why do we need to do this? Wouldn't it be easier to just hire more people on the East Coast?"</blockquote>
       <p>That's a fair question. </p>
-      <p>So to find out, I ran a synthetic simulation. Essentially there were 10 busy sales reps and the simulation ran across 4 weeks. Imagine that within those 4 weeks, 75% of the leads come from the East Coast. I compared round robin to the balanced points system, and then I tried adding more East Coast reps (to make it fair, I ran each setup 20 times and took the average):</p>
+      <p>So to find out, I ran a synthetic simulation. Essentially there were 10 busy sales reps and the simulation ran across 4 weeks. Imagine that within those 4 weeks, 75% of the leads come from the East Coast. I compared round robin to the balanced points system, and then I tried moving more of the 10 reps to the East Coast (to make it fair, I ran each setup 20 times and took the average):</p>
 
       <div class="data-table-wrap">
         <table class="data-table">
@@ -1143,7 +1143,7 @@
               <td>4.4 leads</td>
             </tr>
             <tr class="is-highlight">
-              <td>3 East / 7 West (+2 East)</td>
+              <td>3 East / 7 West (2 reps moved East)</td>
               <td>72.1%</td>
               <td>86.9%</td>
               <td>17.6h &rarr; 4.4h</td>
@@ -1164,8 +1164,8 @@
 
       <p>The cool thing about the synthetic simulations is you can really see how well the algorithm will perform under stress. The results above show that in a realistic scenario waiting hours were cut by ~65%, from about 19.5 hours to 6.8 hours.</p>
       <p>That's just the first row!</p>
-      <p>The more equality you have between East Coast and West Coast teams the shorter the waiting times get. The cut goes up to 77.5% if you have an equal 50/50 team split.&nbsp;</p>
-      <p>To answer the question in the beginning, hiring more people on the East Coast does help but it's not as effective as implementing the points-based algorithm.&nbsp;</p>
+      <p>The more equality you have between East Coast and West Coast teams the shorter the waiting times get. The cut goes up to 77.5% (from 16.0 to 3.6 hours) if you have an equal 50/50 team split.&nbsp;</p>
+      <p>To answer the question from the beginning, having more of your reps on the East Coast does help but it's not as effective as implementing the points-based algorithm.&nbsp;</p>
       <h2>Points algorithm + shared calendar system</h2>
       <p>Since we've already gone this far, might as well make a simulation combining both ideas. I made another simulation and I tried to make a simulation based on a couple of factors:</p>
       <p>The three initial algorithms we go with:</p>
@@ -1179,25 +1179,26 @@
       <!-- FIGURE 5: Synthetic simulation results (still horizontal bar chart) -->
       <figure class="fig" id="fig5">
         <p class="fig-heading">How fast each rule books vs. how uneven it gets</p>
-        <p class="fig-sub">4 busy reps (2 East, 2 West).</p>
+        <p class="fig-sub">The same 10 busy reps as the table above (1 East, 9 West, 75% of leads from the East Coast). Both groups test the same five setups.</p>
         <svg id="svg5" class="fig5-svg" role="img" aria-labelledby="svg5-title svg5-desc">
           <title id="svg5-title">Horizontal bar comparison of bookings within a day and worst lead gap across rules</title>
-          <desc id="svg5-desc">When prospects take the first open time: Take turns books 72.7% within a day with a 1.0 lead gap, Points (mine) books 84.5% with a 3.3 gap, and Soonest free books 89.9% with a 10.3 gap. When prospects pick one of the first 8 times shown: Points, rep's calendar books 27.1% with a 3.9 gap, Book first + 3-lead pause (mine) books 46.5% with a 4.6 gap, and Book first, Cal.com default books 50.8% with a 10.4 gap.</desc>
+          <desc id="svg5-desc">Ten busy reps, 1 East and 9 West, 75% East leads. When prospects take the first open time: round robin with each rep's calendar books 68.5% within a day with a 1.0 lead gap, points 83.3% with 4.4, soonest free 90.9% with 20.1, the shared calendar with Cal.com's default 91.0% with 25.0, and the shared calendar with the pause 84.6% with 6.2. When prospects pick one of the first 8 times shown: round robin 19.8% with 1.0, points 25.4% with 5.0, soonest free 33.8% with 24.3, shared calendar with Cal.com's default 62.3% with 20.2, and shared calendar with the pause 57.2% with 6.8.</desc>
         </svg>
         <p class="fig5-note">The gap is the worst it got in each run, averaged over all the runs. It can go past 3 when the reps who are furthest behind don't have any open time.</p>
-        <figcaption>Averages from my synthetic simulation, 20 runs of 4 business weeks each with 4 busy reps.</figcaption>
+        <figcaption>Averages from my synthetic simulation, 20 runs of 4 business weeks each with the same 10 busy reps.</figcaption>
       </figure>
 
       <p>To see if this works with a real booking tool I tried running this on my own computer. I used an open-source version of Cal.com and I tried to make a Python script that:</p>
-      <ol><li>Listens to new bookings</li><li>Keeps track of which sales rep is furthest behind</li><li>Updates the available sales rep list</li><li>Makes sure that it's in the correct order so that there should be less need for rescheduling meetings that are already booked</li></ol>
-      <p>You can see that the results show that each algorithm and each booking system would result in different results in different spectrums.</p>
-      <p>For example if you want to optimize for getting booked within a day, it's better to just go with soonest free or Cal.com's default.</p>
+      <ol><li>Listens to new bookings</li><li>Keeps track of which sales rep is furthest behind</li><li>Updates the available sales rep list</li><li>Makes sure that the reps are in the correct order without moving meetings that are already booked</li></ol>
+      <p>It worked. Cal.com took every booking, and the script paused and unpaused reps the way it should. The one thing I couldn't test was reschedules, because a reschedule could still move a meeting to a different rep.</p>
+      <p>You can see that the results show that each algorithm and each booking system is good at different things.</p>
+      <p>For example if you want to optimize for getting booked within a day, it's better to just go with Cal.com's default.</p>
       <p>If you want to optimize for less unevenness, you can go for round robin. Essentially the algorithm and the system that I'm proposing would get you right around in the middle.&nbsp;</p>
 
       <h2>What you can learn from all of this</h2>
 
-      <p>Honestly, you don't need to rebuild your whole sales stack to see if this matters for your pipeline. I hope that you can. The lesson that you can take from this is that you need to be tracking your sales pipeline very closely, like tracing everything if you can.</p>
-      <p>You should understand that responding to a lead within 24 hours, regardless of the industry, would probably get you ahead of your competitors. If you do see a problem from your cross-coast leads, then I would probably try to run a variation of this experiment for a month.</p>
+      <p>Honestly, you don't need to rebuild your whole sales stack to see if this matters for your pipeline. The lesson that you can take from this is that you need to be tracking your sales pipeline very closely, like tracing everything if you can.</p>
+      <p>You should understand that responding to a lead within 24 hours would probably get you ahead of your competitors. If you do see a problem from your cross-coast leads, then I would probably try to run a variation of this experiment for a month.</p>
       <p>And if you need any more help or specific help, don't hesitate to reach out to us at massprecision.ai.</p>
 
     </article>
@@ -1624,7 +1625,7 @@
         // Verified 6-lead stream (identical outcomes to SOURCES.md)
         const LEADS = [
           {
-            id: 1, a: 2, b: 28, rr: 'B', es: 'A', pt: 'A',
+            id: 1, a: 2, b: 28, tin: 'Mon 8 AM', ta: 'Mon 10 AM', tb: 'Tue 12 PM', rr: 'B', es: 'A', pt: 'A',
             say: {
               rr: "Lead 1: Bob's turn (28h wait vs Alice 2h) → Bob.",
               es: 'Lead 1: Alice 2h wait vs Bob 28h → Alice.',
@@ -1632,7 +1633,7 @@
             }
           },
           {
-            id: 2, a: 3, b: 8, rr: 'A', es: 'A', pt: 'B',
+            id: 2, a: 3, b: 8, tin: 'Wed 9 AM', ta: 'Wed 12 PM', tb: 'Wed 5 PM', rr: 'A', es: 'A', pt: 'B',
             say: {
               rr: "Lead 2: Alice's turn (3h wait vs Bob 8h) → Alice.",
               es: 'Lead 2: Alice 3h wait vs Bob 8h → Alice.',
@@ -1640,7 +1641,7 @@
             }
           },
           {
-            id: 3, a: 2, b: 32, rr: 'B', es: 'A', pt: 'A',
+            id: 3, a: 2, b: 32, tin: 'Thu 8 AM', ta: 'Thu 10 AM', tb: 'Fri 4 PM', rr: 'B', es: 'A', pt: 'A',
             say: {
               rr: "Lead 3: Bob's turn (32h wait vs Alice 2h) → Bob.",
               es: 'Lead 3: Alice 2h wait vs Bob 32h → Alice.',
@@ -1648,7 +1649,7 @@
             }
           },
           {
-            id: 4, a: 2, b: 36, rr: 'A', es: 'A', pt: 'A',
+            id: 4, a: 2, b: 36, tin: 'Mon 7 AM', ta: 'Mon 9 AM', tb: 'Tue 7 PM', rr: 'A', es: 'A', pt: 'A',
             say: {
               rr: "Lead 4: Alice's turn (2h wait vs Bob 36h) → Alice.",
               es: 'Lead 4: Alice 2h wait vs Bob 36h → Alice.',
@@ -1656,15 +1657,15 @@
             }
           },
           {
-            id: 5, a: 3, b: 10, rr: 'B', es: 'A', pt: 'B',
+            id: 5, a: 3, b: 10, tin: 'Wed 9 AM', ta: 'Wed 12 PM', tb: 'Wed 7 PM', rr: 'B', es: 'A', pt: 'B',
             say: {
               rr: "Lead 5: Bob's turn (10h wait vs Alice 3h) → Bob.",
               es: 'Lead 5: Alice 3h wait vs Bob 10h → Alice.',
-              pt: 'Lead 5: Bob is 1 behind (gap 2), 10h wait → Bob.'
+              pt: 'Lead 5: Bob is 1 behind his fair share (Alice has 2 more), 10h wait → Bob.'
             }
           },
           {
-            id: 6, a: 3, b: 6, rr: 'A', es: 'A', pt: 'B',
+            id: 6, a: 3, b: 6, tin: 'Thu 10 AM', ta: 'Thu 1 PM', tb: 'Thu 4 PM', rr: 'A', es: 'A', pt: 'B',
             say: {
               rr: "Lead 6: Alice's turn (3h wait) → Alice. Done: 3–3 split, 13.0h avg.",
               es: 'Lead 6: Alice 3h vs Bob 6h → Alice. Done: 2.5h avg, Bob got 0.',
@@ -1680,12 +1681,13 @@
         };
         const RULE_ORDER = ['rr', 'es', 'pt'];
 
-        const H = 300;
+        const H = 350;
         const STAGE_Y = 4;
-        const STAGE_H = 38;
-        const LANE_Y = 58;
+        const STAGE_H = 52;
+        const LANE_Y = 72;
         const LANE_H = 236;
-        const SLOT_TOP = 94;
+        const SLOT_TOP = 108;
+        const NOTE_Y = LANE_Y + LANE_H + 18;
         const SLOT_H = 28;
         const SLOT_GAP = 4;
         const LAND_P = 0.48;
@@ -1708,10 +1710,22 @@
           fill: 'var(--surface)', stroke: 'var(--border)', 'stroke-width': 1.4
         });
         const stageText = el('text', {
-          y: STAGE_Y + 23.5, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 600
+          y: STAGE_Y + 21, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 600
+        }, '');
+        const stageText2 = el('text', {
+          y: STAGE_Y + 40, 'text-anchor': 'middle', 'font-size': 12.5, class: 'mono'
         }, '');
         svg.appendChild(stageBg);
         svg.appendChild(stageText);
+        svg.appendChild(stageText2);
+
+        // Footnote: why the waits differ (time zones + busy calendars)
+        const noteText1 = el('text', { y: NOTE_Y, 'font-size': 11.5, class: 'muted' },
+          'All times are East Coast time. Alice works 9–5 ET.');
+        const noteText2 = el('text', { y: NOTE_Y + 15, 'font-size': 11.5, class: 'muted' },
+          'Bob works 9–5 PT (12–8 ET), and some of his days are full.');
+        svg.appendChild(noteText1);
+        svg.appendChild(noteText2);
 
         // Two vertical lanes: Alice (left), Bob (right)
         function buildLane(name) {
@@ -1738,8 +1752,8 @@
           return { g, box, headLine, title, count };
         }
 
-        const laneA = buildLane('Alice');
-        const laneB = buildLane('Bob');
+        const laneA = buildLane('Alice (East)');
+        const laneB = buildLane('Bob (West)');
 
         // Empty slot guides inside each lane
         const emptySlotsA = Array.from({ length: 6 }, (_, i) => {
@@ -1842,8 +1856,10 @@
           const dispSlow = dispW > 24;
           const dispEndWarn = dispIdx === 5 && (activeRule === 'rr' || activeRule === 'es');
 
-          stageText.textContent = `Lead ${dispLead.id} · Alice ${dispLead.a}h wait · Bob ${dispLead.b}h wait`;
+          stageText.textContent = `Lead ${dispLead.id} comes in ${dispLead.tin}`;
           stageText.setAttribute('fill', 'var(--ink)');
+          stageText2.textContent = `Alice free ${dispLead.ta} (${dispLead.a}h) · Bob free ${dispLead.tb} (${dispLead.b}h)`;
+          stageText2.setAttribute('fill', 'var(--ink)');
           setAttrs(stageBg, {
             fill: 'var(--surface)',
             stroke: dispSlow ? 'var(--danger)' : (activeRule === 'pt' ? 'var(--accent)' : 'var(--tone-2)'),
@@ -1926,8 +1942,10 @@
             card.g.setAttribute('transform', `translate(${x.toFixed(1)}, ${destY.toFixed(1)})`);
             card.g.setAttribute('opacity', op.toFixed(2));
 
-            card.leftTxt.textContent = `Lead ${ld.id}`;
-            card.rightTxt.textContent = slow ? `! ${w}h wait` : `${w}h wait`;
+            const narrow = W < 440;
+            card.leftTxt.textContent = `${narrow ? 'L' : 'Lead '}${ld.id} · ${who === 'A' ? ld.ta : ld.tb}`;
+            const wTxt = narrow ? `${w}h` : `${w}h wait`;
+            card.rightTxt.textContent = slow ? `! ${wTxt}` : wTxt;
 
             if (slow) {
               setAttrs(card.rect, {
@@ -2023,6 +2041,9 @@
 
           setAttrs(stageBg, { x: stageX.toFixed(1), width: stageW.toFixed(1) });
           setAttrs(stageText, { x: (W / 2).toFixed(1), 'font-size': W < 400 ? 12.5 : 13 });
+          setAttrs(stageText2, { x: (W / 2).toFixed(1), 'font-size': W < 400 ? 11 : 12.5 });
+          setAttrs(noteText1, { x: 2 });
+          setAttrs(noteText2, { x: 2 });
 
           setAttrs(laneA.box, { x: laneAX.toFixed(1), width: laneW.toFixed(1) });
           setAttrs(laneA.headLine, { x1: laneAX.toFixed(1), x2: (laneAX + laneW).toFixed(1) });
@@ -2543,7 +2564,7 @@
           { type: 'hide', slotIdx: 3, col: -1, stackRow: -1, label: '9:45', say: "9:45 is hidden because Alice is the only one free and she's paused.", tone: 'warn' },
           { type: 'book', slotIdx: 4, col: 1, stackRow: 0, label: '11:00', say: '11:00 goes to Bob. Alice is still 3 ahead of Charlie, so she stays paused.', tone: 'warn' },
           { type: 'book', slotIdx: 5, col: 2, stackRow: 0, label: '11:15', say: '11:15 goes to Charlie. Now even the rep furthest behind has 1 lead.', tone: 'muted' },
-          { type: 'unlock', slotIdx: -1, col: -1, stackRow: -1, label: '', say: "Now the limit is 1 + 3 = 4. Alice is only 2 ahead, so she's unpaused and 9:45 opens back up.", tone: 'accent' }
+          { type: 'unlock', slotIdx: -1, col: -1, stackRow: -1, label: '', say: "Alice can now have up to 1 + 3 = 4 leads. Alice is only 2 ahead, so she's unpaused and 9:45 opens back up.", tone: 'accent' }
         ];
 
         const H = 294;
@@ -3323,29 +3344,35 @@
         const fig = document.getElementById('fig5');
         const svg = document.getElementById('svg5');
 
-        // Exact simulation means from SOURCES.md (20 runs x 4 business weeks, 4 busy reps)
+        // Simulation means from research/sim/results/pooled_experiment.md
+        // (busy world, 10rep_1E9W_eastheavy: 20 runs x 4 business weeks, 10 busy reps, 75% East leads).
+        // Same five rules in both groups so the two prospect behaviours compare like for like.
         // Identical wording on desktop and phone!
         const GROUPS = [
           {
             title: 'When prospects take the first open time',
             rows: [
-              { name: 'Take turns',    pct: 72.7, gap: 1.0,  kind: 'base' },
-              { name: 'Points (mine)', pct: 84.5, gap: 3.3,  kind: 'ours' },
-              { name: 'Soonest free',  pct: 89.9, gap: 10.3, kind: 'warn' }
+              { name: "Round robin, rep's calendar",  pct: 68.5, gap: 1.0,  kind: 'base' },
+              { name: "Points, rep's calendar",       pct: 83.3, gap: 4.4,  kind: 'base' },
+              { name: "Soonest free, rep's calendar", pct: 90.9, gap: 20.1, kind: 'warn' },
+              { name: 'Shared calendar, Cal.com',     pct: 91.0, gap: 25.0, kind: 'warn' },
+              { name: 'Shared calendar + pause',      pct: 84.6, gap: 6.2,  kind: 'ours' }
             ]
           },
           {
             title: 'When prospects pick one of the first 8 times shown',
             rows: [
-              { name: "Points, rep's calendar",           pct: 27.1, gap: 3.9,  kind: 'base' },
-              { name: 'Book first + 3-lead pause (mine)', pct: 46.5, gap: 4.6,  kind: 'ours' },
-              { name: 'Book first, Cal.com default',      pct: 50.8, gap: 10.4, kind: 'warn' }
+              { name: "Round robin, rep's calendar",  pct: 19.8, gap: 1.0,  kind: 'base' },
+              { name: "Points, rep's calendar",       pct: 25.4, gap: 5.0,  kind: 'base' },
+              { name: "Soonest free, rep's calendar", pct: 33.8, gap: 24.3, kind: 'warn' },
+              { name: 'Shared calendar, Cal.com',     pct: 62.3, gap: 20.2, kind: 'warn' },
+              { name: 'Shared calendar + pause',      pct: 57.2, gap: 6.8,  kind: 'ours' }
             ]
           }
         ];
 
         const MAX_PCT = 100;
-        const MAX_GAP = 12;
+        const MAX_GAP = 26;
         let W = 560;
 
         function buildScene() {
@@ -3533,7 +3560,7 @@
                 });
                 svg.appendChild(el('text', { x: barX, y: axisY, 'font-size': 11.5, class: 'mono muted' }, '0'));
                 svg.appendChild(el('text', { x: ref3X.toFixed(1), y: axisY, 'text-anchor': 'middle', 'font-size': 11.5, 'font-weight': 650, class: 'mono muted' }, '3'));
-                svg.appendChild(el('text', { x: (barX + barW / 2).toFixed(1), y: axisY, 'text-anchor': 'middle', 'font-size': 11.5, class: 'mono muted' }, '6'));
+                svg.appendChild(el('text', { x: (barX + barW / 2).toFixed(1), y: axisY, 'text-anchor': 'middle', 'font-size': 11.5, class: 'mono muted' }, String(MAX_GAP / 2)));
                 svg.appendChild(el('text', { x: (barX + barW).toFixed(1), y: axisY, 'text-anchor': 'end', 'font-size': 11.5, class: 'mono muted' }, String(MAX_GAP)));
               }
               y = axisY + 8;
@@ -3633,14 +3660,14 @@
           floorBar.style.width = floorPct + '%';
 
           const underCoast = pe > repE ? 'East Coast' : 'West Coast';
-          const add2Floor = Math.round(Math.abs(pe - ((pe > repE ? e + 2 : e) / (total + 2))) * 100);
+          const add2Floor = Math.round(Math.abs(pe - ((pe > repE ? Math.min(e + 2, total) : Math.max(e - 2, 0)) / total)) * 100);
 
           if (floorPct >= 35) {
             verdictEl.textContent =
               'You have both a staffing problem and a routing problem. Round robin sends about ' + rrPct +
               '% of your leads to the other coast. Even with fair routing, ' + floorPct +
-              "% would still cross coasts, because you just don't have enough reps on the " + underCoast + '. Switching to points would cut wait times right away, and adding 2 ' +
-              underCoast + ' reps would bring that ' + floorPct + '% down to ' + add2Floor + '%.';
+              "% would still cross coasts, because you just don't have enough reps on the " + underCoast + '. Switching to points would cut wait times right away, and moving 2 of your reps to the ' +
+              underCoast + ' would bring that ' + floorPct + '% down to ' + add2Floor + '%.';
           } else if (savedPct >= 15) {
             verdictEl.textContent =
               'This is mostly a routing problem. You already have reps on both coasts, but round robin still sends about ' +
@@ -3650,7 +3677,7 @@
             verdictEl.textContent =
               "You're a bit short on one coast. Round robin sends about " + rrPct +
               '% of your leads to the other coast, and fair routing could bring that down to ' + floorPct +
-              '%. If you added 2 reps on the ' + underCoast + ', it would go down to ' + add2Floor + '%.';
+              '%. If you moved 2 of your reps to the ' + underCoast + ', it would go down to ' + add2Floor + '%.';
           } else {
             verdictEl.textContent =
               'Your team is a pretty good match for where your leads come from (the lowest you could get is ' +
